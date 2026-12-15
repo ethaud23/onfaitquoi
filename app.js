@@ -357,7 +357,7 @@
     var nbSig = (S.signalements[id] || {}).n || 0;
     var sh = $("#sheet");
     sh.innerHTML =
-      '<div class="sheet-visuel" style="background:' + degrade(e) + '"><span class="sheet-poignee"></span><button class="sheet-fermer" aria-label="Fermer">✕</button><span aria-hidden="true">' + c.emoji + '</span></div>' +
+      '<div class="sheet-visuel" style="background:' + degrade(e) + '">' + imageHTML(e, "sheet-photo") + '<span class="sheet-poignee"></span><button class="sheet-fermer" aria-label="Fermer">✕</button><span aria-hidden="true">' + c.emoji + '</span></div>' +
       '<div class="sheet-contenu"><h2 id="sheet-titre">' + esc(e.titre) + '</h2>' + (lieuPrecis(e) ? '<p class="fiche-note">' + noteHTML(e, true) + '</p>' : "") + '<p class="fiche-accroche">' + esc(accroche(e)) + '</p>' +
       (RAISONS[id] ? '<p class="fiche-raison">💡 ' + esc(RAISONS[id]) + '</p>' : "") +
       '<div class="infos">' +
@@ -376,6 +376,7 @@
       '<button class="action" data-act="sms" style="grid-column:1/-1">💬 ' + (estIOS || estMac || estAndroid ? "Prévenir mes potes par SMS" : "Inviter mes potes") + '</button>' +
       '</div>' +
       '<button class="btn-ghost btn-petit" data-act="signaler">⚠️ Signaler une erreur' + (nbSig ? " (" + nbSig + "/3)" : "") + '</button>' +
+      creditHTML(e) +
       '<p class="source">Source : ' + (e.lien ? '<a href="' + esc(e.lien) + '" target="_blank" rel="noopener">' + esc(e.source) + '</a>' : esc(e.source)) + '</p>' +
       '<p class="avertissement">Infos collectées automatiquement le ' + fCourt.format(new Date(DONNEES.mis_a_jour_le)) + ' : vérifie auprès de l\'organisateur avant de te déplacer.</p></div>';
     sh.hidden = false; $("#sheet-fond").hidden = false;
@@ -484,7 +485,7 @@
     el.setAttribute("aria-label", e.titre + ". " + accroche(e) + " " + libDate(e) + ", " + e.lieu.nom + ", " + (p.gratuit ? "gratuit" : p.txt) + ". Appuie pour les détails.");
     el.innerHTML =
       '<div class="tampon oui">J\'Y VAIS</div><div class="tampon non">BOF</div>' +
-      '<div class="carte-visuel" style="background:' + degrade(e) + '">' +
+      '<div class="carte-visuel" style="background:' + degrade(e) + '">' + imageHTML(e, "carte-photo") +
       '<span class="prix-badge' + (p.gratuit ? " gratuit" : "") + '">' + esc(p.txt) + '</span><span class="carte-emoji" aria-hidden="true">' + c.emoji + '</span></div>' +
       '<div class="carte-corps mini"><h2 class="carte-titre">' + esc(e.titre) + '</h2>' +
       '<div class="carte-ligne"><strong>' + esc(libDate(e)) + '</strong><span class="sep">·</span>' + fmtDist(distanceDe(e)) + '</div></div>';
@@ -507,6 +508,14 @@
   function noteHTML(e, grand) {
     var n = noteDemo(e), txt = n.toFixed(1).replace(".", ",");
     return '<span class="note' + (grand ? " grande" : "") + '" aria-label="Note de démonstration ' + txt + ' sur 5">' + etoilesHTML(n) + '<b>' + txt + '</b><small>note de démo</small></span>';
+  }
+  function imageHTML(e, cls) { // vraie photo si disponible, sinon l'emoji de la catégorie reste visible
+    if (!e.image) return "";
+    return '<img class="' + cls + '" src="' + esc(e.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">';
+  }
+  function creditHTML(e) {
+    if (!e.image || !e.credit) return "";
+    return '<p class="credit-photo">📷 Photo : ' + (e.credit_lien ? '<a href="' + esc(e.credit_lien) + '" target="_blank" rel="noopener">' + esc(e.credit) + '</a>' : esc(e.credit)) + '</p>';
   }
   function lieuPrecis(e) { return !/Plusieurs lieux|Centre-ville|À regarder/i.test(e.lieu.nom); }
   function urlAvis(e) { var ville = /\d{5}\s+([^,]+)$/.exec(e.lieu.adresse); return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.lieu.nom.replace(/\s*\(.*\)$/, "") + ", " + (ville ? ville[1] : "Aix-en-Provence")); }
@@ -596,7 +605,7 @@
   function majBadge() { var n = Object.keys(S.swipes).filter(function (id) { return S.swipes[id].choix === "oui" && parId(id); }).length; var b = $("#badge-sorties"); b.textContent = n; b.hidden = n === 0; }
   function itemHTML(e, actions) {
     var c = CATS[e.categorie] || CATS.decouverte, p = libPrix(e);
-    return '<div class="item"><button class="item-visuel" style="background:' + degrade(e) + ';border:0" data-ouvrir="' + e.id + '" aria-label="Détails de ' + esc(e.titre) + '">' + c.emoji + '</button>' +
+    return '<div class="item"><button class="item-visuel" style="background:' + degrade(e) + ';border:0" data-ouvrir="' + e.id + '" aria-label="Détails de ' + esc(e.titre) + '">' + c.emoji + imageHTML(e, "vignette-photo") + '</button>' +
       '<div class="item-texte"><h3>' + esc(e.titre) + '</h3><p>' + esc(libDate(e)) + '</p><p>📍 ' + esc(e.lieu.nom) + ' · ' + (p.gratuit ? "<b class='ok'>Gratuit</b>" : esc(p.txt)) + '</p></div>' +
       '<div class="item-actions">' + actions + '</div></div>';
   }
