@@ -359,6 +359,7 @@
     sh.innerHTML =
       '<div class="sheet-visuel" style="background:' + degrade(e) + '"><span class="sheet-poignee"></span><button class="sheet-fermer" aria-label="Fermer">✕</button><span aria-hidden="true">' + c.emoji + '</span></div>' +
       '<div class="sheet-contenu"><h2 id="sheet-titre">' + esc(e.titre) + '</h2>' + (lieuPrecis(e) ? '<p class="fiche-note">' + noteHTML(e, true) + '</p>' : "") + '<p class="fiche-accroche">' + esc(accroche(e)) + '</p>' +
+      (RAISONS[id] ? '<p class="fiche-raison">💡 ' + esc(RAISONS[id]) + '</p>' : "") +
       '<div class="infos">' +
       '<div class="info"><span>📅</span><span><strong>' + esc(libDate(e)) + '</strong></span></div>' +
       '<div class="info"><span>📍</span><span><strong>' + esc(e.lieu.nom) + '</strong><br>' + esc(e.lieu.adresse) + ' · à ' + fmtDist(distanceDe(e)) + '</span></div>' +
@@ -435,7 +436,7 @@
   }
 
   /* ================= Swipe ================= */
-  var historique = [];
+  var historique = [], RAISONS = {};
   function rendreDeck() {
     var deck = $("#deck"), cartes = pile();
     deck.innerHTML = "";
@@ -467,6 +468,7 @@
       });
       return;
     }
+    cartes.forEach(function (x) { RAISONS[x.e.id] = x.raison; });
     cartes.slice(0, 3).reverse().forEach(function (x, i, arr) {
       var pos = arr.length - 1 - i, el = carteHTML(x, pos);
       deck.appendChild(el);
@@ -482,15 +484,10 @@
     el.setAttribute("aria-label", e.titre + ". " + accroche(e) + " " + libDate(e) + ", " + e.lieu.nom + ", " + (p.gratuit ? "gratuit" : p.txt) + ". Appuie pour les détails.");
     el.innerHTML =
       '<div class="tampon oui">J\'Y VAIS</div><div class="tampon non">BOF</div>' +
-      '<div class="carte-visuel" style="background:' + degrade(e) + '"><span class="carte-cat">' + c.emoji + " " + esc(c.nom) + '</span>' +
-      '<span class="prix-badge' + (p.gratuit ? " gratuit" : "") + '">' + esc(p.txt) + '</span><span class="carte-emoji" aria-hidden="true">' + c.emoji + '</span>' +
-      '<span class="carte-raison">' + esc(x.raison) + '</span></div>' +
-      '<div class="carte-corps"><h2 class="carte-titre">' + esc(e.titre) + '</h2>' +
-      '<p class="carte-accroche">' + esc(accroche(e)) + '</p>' +
-      '<div class="carte-ligne">📅 <strong>' + esc(libDate(e)) + '</strong></div>' +
-      '<div class="carte-ligne">📍 <span>' + esc(e.lieu.nom) + '</span> · ' + fmtDist(distanceDe(e)) + '</div>' +
-      (lieuPrecis(e) ? '<div class="ligne-note">' + noteHTML(e) + '<a class="avis-google" data-avis href="' + urlAvis(e) + '" target="_blank" rel="noopener" aria-label="Voir les vrais avis Google de ' + esc(e.lieu.nom) + '">Avis Google ›</a></div>' : "") +
-      '<div class="carte-tap">Touche la carte pour la description</div></div>';
+      '<div class="carte-visuel" style="background:' + degrade(e) + '">' +
+      '<span class="prix-badge' + (p.gratuit ? " gratuit" : "") + '">' + esc(p.txt) + '</span><span class="carte-emoji" aria-hidden="true">' + c.emoji + '</span></div>' +
+      '<div class="carte-corps mini"><h2 class="carte-titre">' + esc(e.titre) + '</h2>' +
+      '<div class="carte-ligne"><strong>' + esc(libDate(e)) + '</strong><span class="sep">·</span>' + fmtDist(distanceDe(e)) + '</div></div>';
     return el;
   }
   var ACCROCHES = {
