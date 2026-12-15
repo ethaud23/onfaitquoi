@@ -358,7 +358,7 @@
     var sh = $("#sheet");
     sh.innerHTML =
       '<div class="sheet-visuel" style="background:' + degrade(e) + '"><span class="sheet-poignee"></span><button class="sheet-fermer" aria-label="Fermer">✕</button><span aria-hidden="true">' + c.emoji + '</span></div>' +
-      '<div class="sheet-contenu"><h2 id="sheet-titre">' + esc(e.titre) + '</h2><p class="fiche-accroche">' + esc(accroche(e)) + '</p>' +
+      '<div class="sheet-contenu"><h2 id="sheet-titre">' + esc(e.titre) + '</h2>' + (lieuPrecis(e) ? '<p class="fiche-note">' + noteHTML(e, true) + '</p>' : "") + '<p class="fiche-accroche">' + esc(accroche(e)) + '</p>' +
       '<div class="infos">' +
       '<div class="info"><span>📅</span><span><strong>' + esc(libDate(e)) + '</strong></span></div>' +
       '<div class="info"><span>📍</span><span><strong>' + esc(e.lieu.nom) + '</strong><br>' + esc(e.lieu.adresse) + ' · à ' + fmtDist(distanceDe(e)) + '</span></div>' +
@@ -489,7 +489,7 @@
       '<p class="carte-accroche">' + esc(accroche(e)) + '</p>' +
       '<div class="carte-ligne">📅 <strong>' + esc(libDate(e)) + '</strong></div>' +
       '<div class="carte-ligne">📍 <span>' + esc(e.lieu.nom) + '</span> · ' + fmtDist(distanceDe(e)) + '</div>' +
-      (lieuPrecis(e) ? '<a class="avis-google" data-avis href="' + urlAvis(e) + '" target="_blank" rel="noopener" aria-label="Voir les avis Google de ' + esc(e.lieu.nom) + '">⭐ Voir les avis Google du lieu ›</a>' : "") +
+      (lieuPrecis(e) ? '<div class="ligne-note">' + noteHTML(e) + '<a class="avis-google" data-avis href="' + urlAvis(e) + '" target="_blank" rel="noopener" aria-label="Voir les vrais avis Google de ' + esc(e.lieu.nom) + '">Avis Google ›</a></div>' : "") +
       '<div class="carte-tap">Touche la carte pour la description</div></div>';
     return el;
   }
@@ -501,6 +501,16 @@
     famille: "Un vrai bon moment à partager avec les enfants.", decouverte: "Découvre Aix sous un nouveau jour."
   };
   function accroche(e) { return e.accroche || ACCROCHES[e.categorie] || ACCROCHES.decouverte; }
+  // Note de DÉMONSTRATION (prototype) : stable par lieu, entre 3,8 et 4,9. Ce ne sont PAS de vraies notes Google.
+  function noteDemo(e) { return Math.round((3.8 + hash(e.lieu.nom + "note") * 1.1) * 10) / 10; }
+  function etoilesHTML(n) {
+    var h = ""; for (var i = 1; i <= 5; i++) { var r = Math.max(0, Math.min(1, n - i + 1)); h += '<span class="etoile" style="--r:' + Math.round(r * 100) + '%">★</span>'; }
+    return '<span class="etoiles" aria-hidden="true">' + h + "</span>";
+  }
+  function noteHTML(e, grand) {
+    var n = noteDemo(e), txt = n.toFixed(1).replace(".", ",");
+    return '<span class="note' + (grand ? " grande" : "") + '" aria-label="Note de démonstration ' + txt + ' sur 5">' + etoilesHTML(n) + '<b>' + txt + '</b><small>note de démo</small></span>';
+  }
   function lieuPrecis(e) { return !/Plusieurs lieux|Centre-ville/i.test(e.lieu.nom); }
   function urlAvis(e) { var ville = /\d{5}\s+([^,]+)$/.exec(e.lieu.adresse); return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.lieu.nom.replace(/\s*\(.*\)$/, "") + ", " + (ville ? ville[1] : "Aix-en-Provence")); }
   function activerDrag(el, id) {
