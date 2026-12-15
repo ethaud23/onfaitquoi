@@ -711,8 +711,16 @@
     });
     var selP = $("#p-commune"); remplirCommunes(selP, u.centreNom || COMMUNES[0][0]);
     if (!COMMUNES.some(function (c) { return c[0] === u.centreNom; })) selP.insertAdjacentHTML("afterbegin", '<option value="" selected>— ' + esc(u.centreNom || "Aix-en-Provence (centre)") + " —</option>");
-    selP.onchange = function () { if (selP.value === "") return; var c = communeVers(selP.value); u.centre = c.centre; u.centreNom = c.nom; sauver(); $("#p-centre-nom").textContent = c.nom; toast("Zone centrée sur " + c.nom);  };
-    $("#p-gps").onclick = function () { localiser($("#p-gps-etat"), function (res) { if (res) { u.centre = res.centre; u.centreNom = res.nom; sauver(); $("#p-centre-nom").textContent = res.nom; toast("📍 Zone centrée sur ta position"); } }); };
+    selP.onchange = function () { if (selP.value === "") return; var c = communeVers(selP.value); u.centre = c.centre; u.centreNom = c.nom; S.semaine = 0; sauver(); rendreProfil(); toast("Zone centrée sur " + c.nom); };
+    $("#p-gps").onclick = function () {
+      localiser($("#p-gps-etat"), function (res) {
+        if (!res) return;
+        u.centre = res.centre; u.centreNom = res.nom; S.semaine = 0; sauver();
+        rendreProfil(); // met à jour le nom de la zone ET la liste des communes
+        $("#p-gps-etat").textContent = "📍 Position trouvée : ta zone est maintenant centrée sur toi.";
+        toast("📍 Zone centrée sur ta position");
+      });
+    };
     var r = $("#p-rayon"); r.oninput = function () { $("#p-rayon-val").textContent = r.value + " km"; }; r.onchange = function () { u.rayon = +r.value; sauver(); toast("Rayon : " + u.rayon + " km"); };
     $("#p-notifs").onchange = function (ev) {
       if (ev.target.checked) {
