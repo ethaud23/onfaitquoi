@@ -1,5 +1,5 @@
 /* OnFaitQuoi? — service worker : fonctionnement hors ligne + notifications. */
-var CACHE = "onfaitquoi-v4";
+var CACHE = "onfaitquoi-v6";
 var FICHIERS = ["./", "./index.html", "./styles.css", "./app.js", "./donnees.js", "./config.js", "./illustrations.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", function (e) {
@@ -14,7 +14,7 @@ self.addEventListener("fetch", function (e) {
   var url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
   // Réseau d'abord (pour avoir les nouveaux événements), cache si hors ligne
-  e.respondWith(fetch(e.request).then(function (r) {
+  e.respondWith(fetch(e.request, { cache: "no-cache" }).then(function (r) {
     var copie = r.clone(); caches.open(CACHE).then(function (c) { c.put(e.request, copie); }); return r;
   }).catch(function () { return caches.match(e.request).then(function (r) { return r || caches.match("./index.html"); }); }));
 });

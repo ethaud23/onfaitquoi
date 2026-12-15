@@ -890,7 +890,12 @@
 
   /* ================= Service worker (hors ligne + installation) ================= */
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
-    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (reg) { reg.update(); }).catch(function () {});
+    });
+    // quand une nouvelle version du site est installée, on recharge une fois pour l'afficher
+    var dejaRecharge = false, avaitControleur = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange", function () { if (avaitControleur && !dejaRecharge) { dejaRecharge = true; location.reload(); } });
   }
 
   /* ================= Lancement ================= */

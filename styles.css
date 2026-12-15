@@ -339,3 +339,7 @@ main { flex: 1; min-height: 0; position: relative; }
 .illus { display: block; }
 .carte-visuel .illus ~ .carte-emoji, .sheet-visuel .illus ~ span[aria-hidden] { display: none; }
 .sheet-visuel > span[aria-hidden] { position: relative; z-index: 1; }
+
+/* Accroche des cartes : même couleur que dans la fiche */
+.carte-accroche { color: var(--rose); opacity: 1; }
+.carte-accroche::before { content: none; }
