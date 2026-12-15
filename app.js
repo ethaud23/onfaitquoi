@@ -488,6 +488,7 @@
       '<div class="carte-visuel" style="background:' + degrade(e) + '">' + imageHTML(e, "carte-photo") +
       '<span class="prix-badge' + (p.gratuit ? " gratuit" : "") + '">' + esc(p.txt) + '</span><span class="carte-emoji" aria-hidden="true">' + c.emoji + '</span></div>' +
       '<div class="carte-corps mini"><h2 class="carte-titre">' + esc(e.titre) + '</h2>' +
+      '<p class="carte-accroche">' + esc(accroche(e)) + '</p>' +
       '<div class="carte-ligne"><strong>' + esc(libDate(e)) + '</strong><span class="sep">·</span>' + fmtDist(distanceDe(e)) + '</div></div>';
     return el;
   }
@@ -509,8 +510,8 @@
     var n = noteDemo(e), txt = n.toFixed(1).replace(".", ",");
     return '<span class="note' + (grand ? " grande" : "") + '" aria-label="Note de démonstration ' + txt + ' sur 5">' + etoilesHTML(n) + '<b>' + txt + '</b><small>note de démo</small></span>';
   }
-  function imageHTML(e, cls) { // vraie photo si disponible, sinon l'emoji de la catégorie reste visible
-    if (!e.image) return "";
+  function imageHTML(e, cls) { // vraie photo si disponible, sinon illustration unique dessinée par code
+    if (!e.image) return window.ONFQ_ILLUS ? window.ONFQ_ILLUS(e, CATS).replace('class="illus"', 'class="illus ' + cls + '"') : "";
     return '<img class="' + cls + '" src="' + esc(e.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">';
   }
   function creditHTML(e) {
@@ -587,13 +588,15 @@
       };
     }, 380);
   }
-  function afficherPaywall() {
-    var c = config(); $("#toast").hidden = true;
+  function afficherPaywall(motif) {
+    var c = config(), ouverture = motif === "ouverture"; $("#toast").hidden = true;
     modal('<div class="paywall"><div class="paywall-logo">OnFaitQuoi<span>+</span></div>' +
-      '<h2>Swipe sans limite ✨</h2><p>Tu as utilisé tes <strong>' + c.limiteSwipes + ' swipes gratuits</strong> de la semaine.</p>' +
+      (ouverture
+        ? '<h2>Salut ! Prêt·e à sortir&nbsp;? ✨</h2><p>Avec la formule gratuite, tu as <strong>' + c.limiteSwipes + ' swipes par semaine</strong> (encore ' + restants() + ' cette semaine). Passe à la vitesse supérieure&nbsp;:</p>'
+        : '<h2>Swipe sans limite ✨</h2><p>Tu as utilisé tes <strong>' + c.limiteSwipes + ' swipes gratuits</strong> de la semaine.</p>') +
       '<ul class="avantages"><li>♾️ <strong>Swipes illimités</strong>, toute la semaine</li><li>🎯 <strong>Ciblage intelligent</strong> : un algorithme apprend tes goûts, tes horaires et ton budget pour te proposer des sorties moins génériques</li><li>💜 Tu soutiens un projet local et indépendant</li></ul>' +
       '<p class="prix-plus">' + esc(c.prixPlus) + '<small>Sans engagement</small></p>' +
-      '<div class="boutons"><button class="btn-primary btn-plus" id="pw-ok">Passer à OnFaitQuoi+</button><button class="btn-ghost" data-fermer>Plus tard (retour lundi)</button></div>' +
+      '<div class="boutons"><button class="btn-primary btn-plus" id="pw-ok">Passer à OnFaitQuoi+</button><button class="btn-ghost" data-fermer>' + (ouverture ? "Continuer gratuitement" : "Plus tard (retour lundi)") + '</button></div>' +
       '<p class="pw-note">Version de démonstration : aucun paiement n\'est demandé ni enregistré.</p></div>');
     $("#pw-ok").onclick = function () { S.plus = { depuis: Date.now() }; sauver(); fermerModal(); rendreDeck(); toast("✨ Bienvenue dans OnFaitQuoi+ ! Swipes illimités et ciblage intelligent activés."); };
   }
@@ -857,7 +860,13 @@
     if (v === "admin") rendreAdmin();
   }
 
-  function demarrerApp() {
+  function paywallDuJour() {
+    var c = config(), jour = new Date().toDateString();
+    if (!c.paywallActif || estPlus() || S.paywallJour === jour) return;
+    S.paywallJour = jour; sauver();
+    setTimeout(function () { if ($("#modal").hidden && $("#sheet").hidden) afficherPaywall("ouverture"); }, 900);
+  }
+  function demarrerApp(auLancement) {
     $("#onboarding").hidden = true; $("#app").hidden = false;
     appliquerPrefs(); majBadge(); majBoutonInstall();
     $$(".tabbar button").forEach(function (b) { b.onclick = function () { afficher(b.dataset.vue); }; });
@@ -885,5 +894,5 @@
   }
 
   /* ================= Lancement ================= */
-  if (S.user) demarrerApp(); else initOnboarding();
+  if (S.user) { demarrerApp(true); paywallDuJour(); } else initOnboarding();
 })();

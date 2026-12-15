@@ -335,3 +335,7 @@ main { flex: 1; min-height: 0; position: relative; }
 .item-visuel { position: relative; overflow: hidden; }
 .credit-photo { color: var(--texte2); font-size: .75rem; margin: 6px 0 0; }
 .credit-photo a { color: var(--texte2); }
+
+.illus { display: block; }
+.carte-visuel .illus ~ .carte-emoji, .sheet-visuel .illus ~ span[aria-hidden] { display: none; }
+.sheet-visuel > span[aria-hidden] { position: relative; z-index: 1; }
