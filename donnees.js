@@ -3,7 +3,7 @@
    myprovence.fr, sites des lieux. Coordonnées approximatives ; prix = null quand la source ne l'indique pas.
    Ce fichier est remplacé chaque mercredi par la tâche planifiée « Mise à jour hebdo OnFaitQuoi ». */
 window.ONFQ_DONNEES = {
-  "mis_a_jour_le": "2026-12-15T14:50:00+01:00",
+  "mis_a_jour_le": "2026-12-15T15:30:00+01:00",
   "zone": {
     "nom": "Aix-en-Provence",
     "lat": 43.5297,
@@ -1453,9 +1453,9 @@ window.ONFQ_DONNEES = {
       "fin": "2026-12-18T03:50:00+01:00",
       "lieu": {
         "nom": "IPN Club",
-        "adresse": "Aix-en-Provence (adresse : voir le lien)",
-        "lat": 43.529,
-        "lon": 5.447
+        "adresse": "23 cours Sextius, 13100 Aix-en-Provence",
+        "lat": 43.5301,
+        "lon": 5.4432
       },
       "prix": "7,99 à 13 €",
       "gratuit": false,
@@ -1904,9 +1904,9 @@ window.ONFQ_DONNEES = {
       "fin": "2026-12-20T03:50:00+01:00",
       "lieu": {
         "nom": "IPN Club",
-        "adresse": "Aix-en-Provence (adresse : voir le lien)",
-        "lat": 43.529,
-        "lon": 5.447
+        "adresse": "23 cours Sextius, 13100 Aix-en-Provence",
+        "lat": 43.5301,
+        "lon": 5.4432
       },
       "prix": "7,99 à 13 €",
       "gratuit": false,
@@ -2369,6 +2369,411 @@ window.ONFQ_DONNEES = {
       "source": "oazis.app (agenda des sorties d'Aix)",
       "horaires": "À partir de 10 h",
       "accroche": "Plonge dans des projections géantes : une expo où l'on se promène dans l'image."
+    },
+    {
+      "id": "z5-aix",
+      "titre": "Foot à 5 & padel au Z5",
+      "categorie": "sport",
+      "tags": [
+        "foot",
+        "padel",
+        "étudiants",
+        "entre amis"
+      ],
+      "debut": "2026-12-15T09:00:00+01:00",
+      "fin": "2026-12-31T23:59:00+01:00",
+      "horaires": "Tous les jours, 9 h – minuit (sur réservation)",
+      "lieu": {
+        "nom": "Z5 Aix (complexe de Zinédine Zidane)",
+        "adresse": "205 avenue du 12 Juillet 1998, 13290 Aix-en-Provence",
+        "lat": 43.4975,
+        "lon": 5.401
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Le complexe de Zidane aux Milles : sept terrains de foot à 5, dont trois couverts, et douze pistes de padel.",
+      "accroche": "Monte ton équipe et rejoue la finale de 98 sur les terrains de Zizou !",
+      "lien": "https://provence-alpes-cotedazur.com/en/things-to-do/leisure-relaxation/all-relaxation-and-leisure-activities/z5-aix-aix-en-provence-en-3100827",
+      "source": "Provence-Alpes-Côte d'Azur Tourisme / Office de Tourisme d'Aix-en-Provence"
+    },
+    {
+      "id": "bowling-bras-dor",
+      "titre": "Bowling du Bras d'Or",
+      "categorie": "soiree",
+      "tags": [
+        "bowling",
+        "billard",
+        "entre amis",
+        "petit prix"
+      ],
+      "debut": "2026-12-15T14:00:00+01:00",
+      "fin": "2026-12-31T23:59:00+01:00",
+      "horaires": "Tous les jours, jusqu'à 2 h le vendredi et le samedi",
+      "lieu": {
+        "nom": "Bowling du Bras d'Or",
+        "adresse": "23 boulevard Albert Charrier, 13100 Aix-en-Provence",
+        "lat": 43.5236,
+        "lon": 5.456
+      },
+      "prix": "2 à 6 €",
+      "gratuit": false,
+      "description": "Le bowling du centre-ville, avec ses pistes informatisées, une salle de billard et des jeux d'arcade.",
+      "accroche": "Strikes, billard et défis entre potes, à deux pas du centre et à petit prix.",
+      "lien": "https://www.aixenprovencetourism.com/en/fiche/bowling-du-bras-d-or-5530758",
+      "source": "Office de Tourisme d'Aix-en-Provence"
+    },
+    {
+      "id": "in-park-laser",
+      "titre": "In Park : laser game & loisirs indoor",
+      "categorie": "sport",
+      "tags": [
+        "laser game",
+        "indoor",
+        "entre amis"
+      ],
+      "debut": "2026-12-15T14:00:00+01:00",
+      "fin": "2026-12-31T23:00:00+01:00",
+      "horaires": "Tous les jours, 14 h – 23 h",
+      "lieu": {
+        "nom": "In Park",
+        "adresse": "820 rue André Ampère, 13290 Aix-en-Provence",
+        "lat": 43.489,
+        "lon": 5.376
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Un grand complexe de loisirs couvert aux Milles, avec du laser game et d'autres activités à sensations.",
+      "accroche": "Laser game et défis indoor : parfait quand il fait froid dehors.",
+      "lien": "https://marseille-tourisme.com/en/offers/in-park-complexe-de-loisirs-indoor-aix-en-provence-en-3789685",
+      "source": "Marseille Tourisme / Office de Tourisme d'Aix-en-Provence"
+    },
+    {
+      "id": "lasergame-provence",
+      "titre": "Lasergame en Provence",
+      "categorie": "sport",
+      "tags": [
+        "laser game",
+        "plein air",
+        "entre amis"
+      ],
+      "debut": "2026-12-15T10:00:00+01:00",
+      "fin": "2026-12-31T19:00:00+01:00",
+      "horaires": "Sur réservation",
+      "lieu": {
+        "nom": "Lasergame en Provence (Decathlon Village)",
+        "adresse": "Avenue des Chabauds, 13320 Bouc-Bel-Air",
+        "lat": 43.439,
+        "lon": 5.418
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Laser game en pleine nature ou dans un labyrinthe gonflable géant, jusqu'à 30 joueurs par partie.",
+      "accroche": "Jusqu'à 30 joueurs dans un labyrinthe géant : idéal pour un anniv ou une sortie de promo.",
+      "lien": "https://aixenprovencetourism.com/en/fiche/lasergame-en-provence-5583386",
+      "source": "Office de Tourisme d'Aix-en-Provence"
+    },
+    {
+      "id": "mind-and-run",
+      "titre": "Escape game Mind & Run",
+      "categorie": "soiree",
+      "tags": [
+        "escape game",
+        "énigmes",
+        "entre amis"
+      ],
+      "debut": "2026-12-15T11:00:00+01:00",
+      "fin": "2026-12-31T23:00:00+01:00",
+      "horaires": "Tous les jours, 11 h – 23 h (sur réservation)",
+      "lieu": {
+        "nom": "Mind & Run",
+        "adresse": "25 rue de Cuques, 13100 Aix-en-Provence",
+        "lat": 43.5222,
+        "lon": 5.4505
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Le plus grand escape game d'Aix : on s'enferme en équipe et on a une heure pour s'échapper.",
+      "accroche": "Une heure, des énigmes, ton équipe : sauras-tu sortir à temps ?",
+      "lien": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/mind-run-aix-en-provence-fr-3037777/",
+      "source": "Provence-Alpes-Côte d'Azur Tourisme"
+    },
+    {
+      "id": "move-to-aixit",
+      "titre": "Move To Aixit : escape game & bar à jeux",
+      "categorie": "soiree",
+      "tags": [
+        "escape game",
+        "bar à jeux",
+        "entre amis"
+      ],
+      "debut": "2026-12-15T11:00:00+01:00",
+      "fin": "2026-12-31T23:00:00+01:00",
+      "horaires": "Sur réservation",
+      "lieu": {
+        "nom": "Move To Aixit",
+        "adresse": "378 rue Bastide de Verdaches, 13290 Aix-en-Provence",
+        "lat": 43.496,
+        "lon": 5.399
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Un lieu qui mélange escape game d'action, bar à jeux et restauration, à la Pioline.",
+      "accroche": "Escape game, jeux de société et un verre : la soirée complète au même endroit.",
+      "lien": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/move-to-aixit-action-escape-game-aix-en-provence-fr-4324562/",
+      "source": "Provence-Alpes-Côte d'Azur Tourisme"
+    },
+    {
+      "id": "base-vr",
+      "titre": "La Base VR : réalité virtuelle",
+      "categorie": "soiree",
+      "tags": [
+        "réalité virtuelle",
+        "escape game",
+        "entre amis"
+      ],
+      "debut": "2026-12-15T10:00:00+01:00",
+      "fin": "2026-12-31T22:00:00+01:00",
+      "horaires": "Sur réservation",
+      "lieu": {
+        "nom": "La Base VR",
+        "adresse": "641 avenue Guillaume du Vair, 13290 Aix-en-Provence",
+        "lat": 43.4925,
+        "lon": 5.383
+      },
+      "prix": "35 €",
+      "gratuit": false,
+      "description": "Escape games et aventures en réalité virtuelle à vivre à plusieurs.",
+      "accroche": "Casque sur la tête, tu changes de monde : sensations garanties entre potes.",
+      "lien": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/la-base-vr-salle-de-realite-virtuelle-aix-en-provence-fr-4732653/",
+      "source": "Provence-Alpes-Côte d'Azur Tourisme"
+    },
+    {
+      "id": "club-ipn",
+      "titre": "IPN Club",
+      "categorie": "soiree",
+      "tags": [
+        "club",
+        "étudiants",
+        "électro",
+        "nuit"
+      ],
+      "debut": "2026-12-15T23:59:00+01:00",
+      "fin": "2026-12-31T05:00:00+01:00",
+      "horaires": "Du mardi au samedi, minuit – 5 h",
+      "lieu": {
+        "nom": "IPN Club",
+        "adresse": "23 cours Sextius, 13100 Aix-en-Provence",
+        "lat": 43.5301,
+        "lon": 5.4432
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Le club emblématique des étudiants aixois, avec des soirées à thème toute l'année.",
+      "accroche": "Le QG des étudiants aixois : soirées à thème du mardi au samedi.",
+      "lien": "https://www.aixenprovencetourism.com/en/fiche/ipn-club-5519527",
+      "source": "Office de Tourisme d'Aix-en-Provence"
+    },
+    {
+      "id": "club-scat",
+      "titre": "Le Scat Club",
+      "categorie": "soiree",
+      "tags": [
+        "club",
+        "concerts live",
+        "caves voûtées",
+        "nuit"
+      ],
+      "debut": "2026-12-15T23:59:00+01:00",
+      "fin": "2026-12-31T06:00:00+01:00",
+      "horaires": "Du mardi au samedi, minuit – 6 h",
+      "lieu": {
+        "nom": "Le Scat Club",
+        "adresse": "11 rue de la Verrerie, 13100 Aix-en-Provence",
+        "lat": 43.5304,
+        "lon": 5.4478
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Un club installé dans des caves voûtées du vieil Aix, connu pour ses concerts live.",
+      "accroche": "Des caves médiévales, de la musique live et une ambiance unique jusqu'au bout de la nuit.",
+      "lien": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/le-scat-club-aix-en-provence-fr-3261629/",
+      "source": "Provence-Alpes-Côte d'Azur Tourisme"
+    },
+    {
+      "id": "club-son-guitares",
+      "titre": "Son des Guitares",
+      "categorie": "soiree",
+      "tags": [
+        "club",
+        "nuit",
+        "centre-ville"
+      ],
+      "debut": "2026-12-17T23:59:00+01:00",
+      "fin": "2026-12-31T05:00:00+01:00",
+      "horaires": "Jeudi, vendredi et samedi, minuit – 5 h",
+      "lieu": {
+        "nom": "Son des Guitares",
+        "adresse": "4 boulevard Carnot, 13100 Aix-en-Provence",
+        "lat": 43.5272,
+        "lon": 5.454
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Une boîte de nuit du centre-ville d'Aix, ouverte en fin de semaine.",
+      "accroche": "Le spot du centre pour finir la soirée en dansant, du jeudi au samedi.",
+      "lien": "https://aixenprovencetourism.com/en/fiche/son-des-guitares-aix-5519603",
+      "source": "Office de Tourisme d'Aix-en-Provence"
+    },
+    {
+      "id": "club-mistral",
+      "titre": "Le Mistral",
+      "categorie": "soiree",
+      "tags": [
+        "club",
+        "nuit",
+        "centre-ville"
+      ],
+      "debut": "2026-12-15T23:59:00+01:00",
+      "fin": "2026-12-31T05:00:00+01:00",
+      "horaires": "Du mardi au samedi en hiver",
+      "lieu": {
+        "nom": "Le Mistral",
+        "adresse": "3 rue Frédéric Mistral, 13100 Aix-en-Provence",
+        "lat": 43.5255,
+        "lon": 5.4478
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "La discothèque historique du centre-ville, à deux pas du Cours Mirabeau.",
+      "accroche": "Un classique de la nuit aixoise, en plein centre-ville.",
+      "lien": "https://www.aixenprovencetourism.com/en/fiche/le-mistral-5518636",
+      "source": "Office de Tourisme d'Aix-en-Provence"
+    },
+    {
+      "id": "cine-renoir",
+      "titre": "Cinéma Le Renoir : les films à l'affiche",
+      "categorie": "cinema",
+      "tags": [
+        "films",
+        "sorties ciné",
+        "centre-ville"
+      ],
+      "debut": "2026-12-15T10:00:00+01:00",
+      "fin": "2026-12-31T23:30:00+01:00",
+      "horaires": "Tous les jours (séances sur pathe.fr)",
+      "lieu": {
+        "nom": "Cinéma Le Renoir",
+        "adresse": "24 cours Mirabeau, 13100 Aix-en-Provence",
+        "lat": 43.5266,
+        "lon": 5.448
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Le Cézanne est fermé pour rénovation : ses films sont programmés au Renoir, sur le Cours Mirabeau.",
+      "accroche": "Les sorties ciné de la semaine en plein centre : pop-corn et grand écran !",
+      "lien": "https://www.pathe.fr/cinemas/cinema-le-cezanne",
+      "source": "Pathé"
+    },
+    {
+      "id": "cine-mazarin",
+      "titre": "Cinéma Le Mazarin : films d'auteur et VO",
+      "categorie": "cinema",
+      "tags": [
+        "films",
+        "vo",
+        "art et essai"
+      ],
+      "debut": "2026-12-15T10:00:00+01:00",
+      "fin": "2026-12-31T23:30:00+01:00",
+      "horaires": "Tous les jours (séances sur pathe.fr)",
+      "lieu": {
+        "nom": "Cinéma Le Mazarin",
+        "adresse": "6 rue Laroque, 13100 Aix-en-Provence",
+        "lat": 43.5243,
+        "lon": 5.4494
+      },
+      "prix": "13,90 € (plein tarif)",
+      "gratuit": false,
+      "description": "Le cinéma des cinéphiles curieux, avec des films en version originale et des séances spéciales.",
+      "accroche": "Pour les amateurs de VO et de pépites qu'on ne voit pas ailleurs.",
+      "lien": "https://www.pathe.fr/cinemas/cinema-le-mazarin",
+      "source": "Pathé"
+    },
+    {
+      "id": "rugby-nevers-provence-1812",
+      "titre": "Rugby : Nevers – Provence Rugby en direct au bar",
+      "categorie": "sport",
+      "tags": [
+        "rugby",
+        "match",
+        "bar",
+        "pro d2"
+      ],
+      "debut": "2026-12-18T19:30:00+01:00",
+      "fin": "2026-12-18T22:00:00+01:00",
+      "lieu": {
+        "nom": "Le Grand Comptoir",
+        "adresse": "Aix-en-Provence (adresse : voir le lien)",
+        "lat": 43.529,
+        "lon": 5.447
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Le club aixois joue à Nevers en Pro D2 : le match est diffusé au Grand Comptoir.",
+      "accroche": "Viens pousser derrière Provence Rugby avec une bière, comme au stade !",
+      "lien": "https://oazis.app/sorties/aix-en-provence/noel",
+      "source": "oazis.app (agenda des sorties d'Aix)"
+    },
+    {
+      "id": "cdf-castanet-om",
+      "titre": "Coupe de France : Castanet – OM",
+      "categorie": "sport",
+      "tags": [
+        "foot",
+        "om",
+        "coupe de france",
+        "à la télé"
+      ],
+      "debut": "2026-12-19T14:00:00+01:00",
+      "fin": "2026-12-20T23:00:00+01:00",
+      "horaires": "Samedi 19 ou dimanche 20 décembre (horaire à confirmer)",
+      "lieu": {
+        "nom": "À regarder à la télé ou dans un bar sportif",
+        "adresse": "Aix-en-Provence",
+        "lat": 43.529,
+        "lon": 5.447
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "L'OM entre en lice en Coupe de France chez l'US Castanet, un club de National 2. Le jour et l'heure exacts ne sont pas encore fixés.",
+      "accroche": "Le petit Poucet contre l'OM : le genre de match où tout peut arriver !",
+      "lien": "https://stephanelarue.com/castanet-om-le-club-de-n2-cherche-un-stade-a-toulouse-pour-recevoir-marseille/",
+      "source": "stephanelarue.com"
+    },
+    {
+      "id": "cdf-milizac-psg-1912",
+      "titre": "Coupe de France : Saint-Pierre Milizac – PSG",
+      "categorie": "sport",
+      "tags": [
+        "foot",
+        "psg",
+        "coupe de france",
+        "à la télé"
+      ],
+      "debut": "2026-12-19T21:00:00+01:00",
+      "fin": "2026-12-19T23:00:00+01:00",
+      "lieu": {
+        "nom": "À regarder à la télé ou dans un bar sportif",
+        "adresse": "Aix-en-Provence",
+        "lat": 43.529,
+        "lon": 5.447
+      },
+      "prix": null,
+      "gratuit": null,
+      "description": "Le PSG commence sa Coupe de France sur la pelouse d'un club amateur breton.",
+      "accroche": "Un club amateur face aux stars du PSG : l'affiche à suivre entre potes.",
+      "lien": "https://www.psg.fr/football-masculin/calendrier",
+      "source": "PSG"
     }
   ]
 };

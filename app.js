@@ -19,8 +19,8 @@
   var AGES = ["Moins de 18 ans", "18–25 ans", "26–35 ans", "36–50 ans", "51–65 ans", "Plus de 65 ans"];
   var BONUS_AGE = {
     "Moins de 18 ans": { famille: .5, sport: .6, concert: .4, cinema: .4 },
-    "18–25 ans":       { soiree: 1, concert: .7, theatre: .3 },
-    "26–35 ans":       { soiree: .6, concert: .6, theatre: .4, expo: .2 },
+    "18–25 ans":       { soiree: 1, concert: .7, sport: .6, cinema: .4, theatre: .3 },
+    "26–35 ans":       { soiree: .7, concert: .6, sport: .5, theatre: .4, cinema: .3, expo: .2 },
     "36–50 ans":       { famille: .7, theatre: .4, marche: .3 },
     "51–65 ans":       { decouverte: .6, expo: .5, concert: .4, marche: .3 },
     "Plus de 65 ans":  { decouverte: .8, expo: .6, concert: .4, marche: .4 }
@@ -511,7 +511,7 @@
     var n = noteDemo(e), txt = n.toFixed(1).replace(".", ",");
     return '<span class="note' + (grand ? " grande" : "") + '" aria-label="Note de démonstration ' + txt + ' sur 5">' + etoilesHTML(n) + '<b>' + txt + '</b><small>note de démo</small></span>';
   }
-  function lieuPrecis(e) { return !/Plusieurs lieux|Centre-ville/i.test(e.lieu.nom); }
+  function lieuPrecis(e) { return !/Plusieurs lieux|Centre-ville|À regarder/i.test(e.lieu.nom); }
   function urlAvis(e) { var ville = /\d{5}\s+([^,]+)$/.exec(e.lieu.adresse); return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.lieu.nom.replace(/\s*\(.*\)$/, "") + ", " + (ville ? ville[1] : "Aix-en-Provence")); }
   function activerDrag(el, id) {
     var x0 = 0, y0 = 0, dx = 0, dy = 0, actif = false, bouge = false;
