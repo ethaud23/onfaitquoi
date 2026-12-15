@@ -31,7 +31,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Course festive d'environ 5 km dans les rues d'Aix, au profit des enfants hospitalisés.",
       "lien": "https://www.fest.fr/agenda/bouches-du-rhone/aix-en-provence",
-      "source": "Office de Tourisme / fest.fr"
+      "source": "Office de Tourisme / fest.fr",
+      "accroche": "Enfile ton bonnet et cours pour la bonne cause : l'ambiance de Noël en bonus !"
     },
     {
       "id": "cartable-rouge-1512",
@@ -53,7 +54,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Spectacle jeune public : deux écoliers très différents apprennent à s'apprivoiser.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Une jolie histoire d'amitié qui parle autant aux enfants qu'aux parents."
     },
     {
       "id": "paradoxe-1512",
@@ -74,7 +76,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Duo de Guillaume Vincent et Florence Janas : deux « jumeaux de théâtre » mêlent leurs vies et leurs deuils.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Un duo de théâtre intime et bouleversant, de ceux qui te restent en tête."
     },
     {
       "id": "conservatoire-musiques-actuelles-1512",
@@ -98,7 +101,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Les étudiants du Conservatoire Darius Milhaud reprennent des titres pop, rock, funk et soul.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Des jeunes talents qui reprennent tes tubes pop-rock, et c'est gratuit !"
     },
     {
       "id": "apero-rando-1512",
@@ -121,7 +125,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Un verre entre randonneurs pour préparer une prochaine sortie. 8 personnes maximum.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Un verre, des nouveaux potes et ta prochaine rando déjà calée."
     },
     {
       "id": "marche-truffes-1612",
@@ -143,7 +148,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Truffes, poutargue, foie gras, huile d'olive : un marché de produits du terroir avant les fêtes.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Le diamant noir de Provence à portée de main : parfait pour épater à table."
     },
     {
       "id": "hibou-chouchou-1612",
@@ -166,7 +172,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Spectacle jeune public : des instruments de musique ont disparu dans une forêt enchantée. Aussi les 19 et 20 décembre.",
       "lien": "https://www.fest.fr/agenda/bouches-du-rhone/aix-en-provence",
-      "source": "Office de Tourisme / fest.fr"
+      "source": "Office de Tourisme / fest.fr",
+      "accroche": "30 minutes de magie musicale pour émerveiller les tout-petits."
     },
     {
       "id": "noel-mareschale-1612",
@@ -189,7 +196,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Animation de Noël en famille, sous le signe de la créativité.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Un après-midi créatif et chaleureux pour bricoler Noël en famille."
     },
     {
       "id": "plantes-sauvages-1612",
@@ -212,7 +220,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Balade guidée pour apprendre à reconnaître les plantes comestibles de saison.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Apprends à cueillir ce que la nature offre : tu ne verras plus tes balades pareil."
     },
     {
       "id": "caruso-1612",
@@ -234,7 +243,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Portrait du ténor Enrico Caruso, figure majeure de l'opéra.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Plonge dans la légende du plus grand ténor de l'histoire."
     },
     {
       "id": "presque-vernissage-1612",
@@ -257,7 +267,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Rencontre avec les artistes de l'expo « Faites vos vœux ! », avec tirage de la tombola artistique.",
       "lien": "https://www.fest.fr/agenda/bouches-du-rhone/aix-en-provence",
-      "source": "Office de Tourisme / fest.fr"
+      "source": "Office de Tourisme / fest.fr",
+      "accroche": "Rencontre les artistes, trinque, et tente de repartir avec une œuvre !"
     },
     {
       "id": "jam-jazz-1612",
@@ -280,7 +291,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Soirée d'improvisation jazz ouverte aux musiciens et au public. Aussi le 17 décembre.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Des musiciens qui improvisent sous tes yeux, dans un café ultra convivial, gratuit."
     },
     {
       "id": "onf-bach-1612",
@@ -303,7 +315,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "L'Orchestre national de France et le Chœur de Radio France, dirigés par Trevor Pinnock, dans les cantates de l'Oratorio de Noël.",
       "lien": "https://www.myprovence.fr/agenda/concert/aix-en-provence/concert-orchestre-national-de-france-choeur-de-radio-france",
-      "source": "myprovence.fr"
+      "source": "myprovence.fr",
+      "accroche": "Un des plus grands orchestres de France pour un Bach qui donne des frissons."
     },
     {
       "id": "casse-noisette-1612",
@@ -327,7 +340,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Le grand ballet de Noël sur la musique de Tchaïkovski, avec orchestre.",
       "lien": "https://www.frequence-sud.fr/art-102236-casse-noisette_-_ballet___orchestre_aix_en_provence",
-      "source": "frequence-sud.fr"
+      "source": "frequence-sud.fr",
+      "accroche": "Le ballet de Noël par excellence, avec orchestre : la magie à l'état pur."
     },
     {
       "id": "crossover-1612",
@@ -349,7 +363,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Trois binômes de chorégraphes réunis par (LA)HORDE. Aussi le 17 décembre.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Trois duos de chorégraphes pour une danse qui casse les codes."
     },
     {
       "id": "depetrini-1612",
@@ -371,7 +386,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "One-woman-show sur le sentiment de ne jamais être à sa place. Aussi le 17 décembre.",
       "lien": "https://www.fest.fr/agenda/bouches-du-rhone/aix-en-provence",
-      "source": "Office de Tourisme / fest.fr"
+      "source": "Office de Tourisme / fest.fr",
+      "accroche": "Un one-woman-show drôle et sincère pour tous ceux qui se sentent parfois à côté."
     },
     {
       "id": "worde-wild-web-1712",
@@ -393,7 +409,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Conférence sur les robots qui envahissent internet.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Les robots ont envahi internet : viens comprendre comment, et rire un peu jaune."
     },
     {
       "id": "apero-rando-1812",
@@ -416,7 +433,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Un verre entre randonneurs pour préparer une prochaine sortie. 8 personnes maximum.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Un verre, des nouveaux potes et ta prochaine rando déjà calée."
     },
     {
       "id": "art-en-direct-1812",
@@ -438,7 +456,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Performance artistique en direct dans la galerie.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Regarde une œuvre naître en direct : une expérience rare et gratuite."
     },
     {
       "id": "soiree-astrale-1812",
@@ -461,7 +480,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Soirée d'ouverture de l'exposition « Submission Submission, Le portrait de Sainte Agathe ».",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Art contemporain, ambiance de soirée et entrée libre : la sortie arty de la semaine."
     },
     {
       "id": "olive-1812",
@@ -483,7 +503,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Le parcours drôle d'un ancien militaire revenu à la vie civile. Aussi le 19 décembre.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "De l'armée à la scène : un humour piquant et plein d'autodérision."
     },
     {
       "id": "essentiels-aix-1912",
@@ -506,7 +527,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Les incontournables de la vieille ville en 1 h 30. Aussi le 26 décembre.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Tout le charme d'Aix en 1 h 30 : idéal pour impressionner tes invités."
     },
     {
       "id": "conference-noel-provence-1912",
@@ -529,7 +551,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "L'histoire des Noëls provençaux à travers des textes anciens.",
       "lien": "https://oazis.app/sorties/aix-en-provence/vacances-de-noel",
-      "source": "Office de Tourisme / oazis.app"
+      "source": "Office de Tourisme / oazis.app",
+      "accroche": "Découvre d'où viennent les 13 desserts et le gros souper, gratuitement."
     },
     {
       "id": "bibemus-1912",
@@ -552,7 +575,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Visite des carrières qui ont inspiré Cézanne. Aussi le 26 décembre.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Marche dans les paysages ocre qui ont inspiré les toiles de Cézanne."
     },
     {
       "id": "baleti-1912",
@@ -576,7 +600,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Grand bal de Noël ouvert à tous avec le MAQX-Duo : danses collectives, en couple ou en solo, sur la scène du Cours.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Pas besoin de savoir danser : on te prend par la main sur le Cours, gratuitement !"
     },
     {
       "id": "noel-renaissance-1912",
@@ -599,7 +624,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Cinq voix et un luthiste interprètent des Noëls de la Renaissance.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Des chants de Noël venus de la Renaissance, gratuits et tout en douceur."
     },
     {
       "id": "veillee-calendale-1912",
@@ -623,7 +649,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Repas-spectacle avec danses, musiques et chants provençaux.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Le vrai Noël provençal : repas, chants et danses comme autrefois."
     },
     {
       "id": "stand-up-place-1912",
@@ -645,7 +672,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Plusieurs humoristes de la région se succèdent sur scène.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Plusieurs humoristes, plusieurs styles : impossible de ne pas rire au moins une fois."
     },
     {
       "id": "zygel-disney-1912",
@@ -668,7 +696,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Le pianiste improvisateur revisite les musiques des films Disney.",
       "lien": "https://www.myprovence.fr/agenda/concert/aix-en-provence/concert-fantaisies-sur-walt-disney-jean-francois-zygel",
-      "source": "myprovence.fr"
+      "source": "myprovence.fr",
+      "accroche": "Tes musiques Disney préférées réinventées en direct par un génie du piano."
     },
     {
       "id": "tambourin-1912",
@@ -691,7 +720,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Œuvre pour voix, chœur et instruments provençaux.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Le son unique du tambourin provençal pour un Noël 100 % d'ici, gratuit."
     },
     {
       "id": "hibou-chouchou-1912",
@@ -714,7 +744,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Spectacle jeune public dans une forêt enchantée. Aussi le 20 décembre.",
       "lien": "https://www.fest.fr/agenda/bouches-du-rhone/aix-en-provence",
-      "source": "Office de Tourisme / fest.fr"
+      "source": "Office de Tourisme / fest.fr",
+      "accroche": "30 minutes de magie musicale pour émerveiller les tout-petits."
     },
     {
       "id": "paul-cezanne-2012",
@@ -737,7 +768,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Sur les lieux qui ont façonné le peintre. Aussi le 27 décembre.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Suis les pas du peintre le plus célèbre d'Aix, rue après rue."
     },
     {
       "id": "zola-2112",
@@ -759,7 +791,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Sur les traces d'Émile Zola dans la ville qui lui a inspiré Plassans.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Aix à travers les yeux de Zola : une balade qui donne envie de relire ses romans."
     },
     {
       "id": "archets-roy-rene-2112",
@@ -782,7 +815,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Concert de Noël des Archets du Roy René dans la cathédrale.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Des cordes sous les voûtes de la cathédrale : l'ambiance de Noël garantie."
     },
     {
       "id": "apero-rando-2212",
@@ -805,7 +839,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Un verre entre randonneurs pour préparer une prochaine sortie. 8 personnes maximum.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Un verre, des nouveaux potes et ta prochaine rando déjà calée."
     },
     {
       "id": "talons-crampons-2312",
@@ -828,7 +863,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Comédie autour d'un commentateur sportif. Aussi le 24 décembre à 19 h.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Foot, mauvaise foi et fous rires : la comédie parfaite avant le réveillon."
     },
     {
       "id": "venise-2312",
@@ -850,7 +886,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "L'histoire tendre et drôle d'un adolescent de 15 ans.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Une comédie tendre et hilarante, adorée partout où elle passe."
     },
     {
       "id": "pere-noel-enrhume-2412",
@@ -872,7 +909,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Spectacle jeune public de Noël. Aussi les 26 et 27 décembre.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Le Père Noël a besoin d'aide : les enfants vont adorer le sauver !"
     },
     {
       "id": "cartier-bresson-2612",
@@ -895,7 +933,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Visite de l'exposition Henri Cartier-Bresson accompagnée en musique.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Des photos légendaires accompagnées de musique : une visite pas comme les autres."
     },
     {
       "id": "xxe-siecle-2612",
@@ -917,7 +956,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Un siècle d'histoire revisité avec humour.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Révise ton histoire en rigolant : le XXe siècle comme on ne te l'a jamais raconté."
     },
     {
       "id": "rois-aix-2712",
@@ -940,7 +980,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "La tradition de la venue des Rois mages à Aix.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Découvre les traditions des Rois à Aix, la veille de la galette !"
     },
     {
       "id": "marche-noel-chalets",
@@ -965,7 +1006,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Une cinquantaine de chalets d'artisans et de producteurs sous les platanes : idées cadeaux, vin chaud et gourmandises.",
       "lien": "https://www.myprovence.fr/agenda/marche-de-noel/aix-en-provence/marche-de-noel-daix-en-provence-les-chalets",
-      "source": "myprovence.fr / Office de Tourisme"
+      "source": "myprovence.fr / Office de Tourisme",
+      "accroche": "Vin chaud, idées cadeaux et lumières sous les platanes : l'incontournable des fêtes."
     },
     {
       "id": "marche-13-desserts",
@@ -989,7 +1031,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Les 13 desserts de la tradition provençale et des produits du terroir pour la table de Noël.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Tout pour réussir ta table de Noël provençale, au même endroit."
     },
     {
       "id": "mapping-avent",
@@ -1014,7 +1057,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Chaque soir, une nouvelle case du calendrier de l'Avent projetée en lumière sur la façade.",
       "lien": "https://www.aixenprovencetourism.com/en/",
-      "source": "Office de Tourisme d'Aix-en-Provence"
+      "source": "Office de Tourisme d'Aix-en-Provence",
+      "accroche": "5 minutes de lumière magique chaque soir : une nouvelle surprise à chaque fois."
     },
     {
       "id": "momaix",
@@ -1039,7 +1083,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Le rendez-vous des familles : théâtre, danse, musique et contes dans les salles de la ville.",
       "lien": "https://www.aixenprovencetourism.com/explorer/visiter-aix-en-provence-hiver/decembre-que-faire-aix-en-provence/",
-      "source": "Office de Tourisme d'Aix-en-Provence"
+      "source": "Office de Tourisme d'Aix-en-Provence",
+      "accroche": "Le festival où les enfants sont rois : spectacles à gogo dans toute la ville."
     },
     {
       "id": "biennale-numerique",
@@ -1063,7 +1108,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Expositions et installations d'art numérique dans toute la ville. Derniers jours.",
       "lien": "https://www.aixenprovencetourism.com/explorer/visiter-aix-en-provence-hiver/decembre-que-faire-aix-en-provence/",
-      "source": "Office de Tourisme d'Aix-en-Provence"
+      "source": "Office de Tourisme d'Aix-en-Provence",
+      "accroche": "L'art de demain s'expose aujourd'hui : derniers jours pour en prendre plein les yeux."
     },
     {
       "id": "faites-vos-voeux",
@@ -1087,7 +1133,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Nouvelle exposition de petits formats, avec la tombola artistique « Un ticket pour l'art ».",
       "lien": "https://www.fest.fr/agenda/bouches-du-rhone/aix-en-provence",
-      "source": "Office de Tourisme / fest.fr"
+      "source": "Office de Tourisme / fest.fr",
+      "accroche": "Des petits formats d'artistes, parfaits pour un cadeau original."
     },
     {
       "id": "outre-soi",
@@ -1109,7 +1156,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Exposition d'art contemporain en galerie.",
       "lien": "https://icicejour.fr/bouches-du-rhone/aix-en-provence/agenda/",
-      "source": "Office de Tourisme (DATAtourisme)"
+      "source": "Office de Tourisme (DATAtourisme)",
+      "accroche": "Une expo contemporaine pour s'évader quelques minutes du quotidien."
     },
     {
       "id": "lub-stand-up-1512",
@@ -1131,7 +1179,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Un stand-up spécial fêtes pour bien lancer la semaine de Noël.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Le stand-up idéal pour décompresser avant les fêtes."
     },
     {
       "id": "sbk-ocargo-1512",
@@ -1154,7 +1203,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Soirée dansante latino ouverte à tous niveaux. Revient le mardi 22 décembre.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Salsa, bachata, kizomba : viens danser, même débutant, et c'est gratuit !"
     },
     {
       "id": "baleti-krez-peou-1612",
@@ -1178,7 +1228,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Bal provençal au son de la vielle à roue, du toun-toun et des percussions populaires.",
       "lien": "https://www.aixenprovencetourism.com/aix-en-provence-fete-noel/spectacles-concerts-animations-noel/",
-      "source": "Office de Tourisme d'Aix-en-Provence"
+      "source": "Office de Tourisme d'Aix-en-Provence",
+      "accroche": "Vielle à roue et danses provençales en plein air : la fête comme ici, gratuite."
     },
     {
       "id": "vasarely-ateliers-1612",
@@ -1201,7 +1252,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Atelier créatif de Noël dans le célèbre bâtiment op art. Aussi le 23 décembre.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Crée tes déco de Noël dans un bâtiment d'art totalement hypnotique."
     },
     {
       "id": "noel-monstrueux-1612",
@@ -1223,7 +1275,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Spectacle de Noël pour les petits, entre frissons rigolos et magie.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Des monstres plus rigolos qu'effrayants pour un Noël plein de rires."
     },
     {
       "id": "invitation-1612",
@@ -1244,7 +1297,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Une comédie de boulevard sur un dîner qui ne se passe pas comme prévu.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Un dîner qui dérape : la comédie de boulevard qui fait mouche."
     },
     {
       "id": "ciné-blonde-venus-1712",
@@ -1267,7 +1321,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Projection du classique de Josef von Sternberg avec Marlene Dietrich, dans le cycle cinéma de l'école d'art.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Marlene Dietrich sur grand écran : le glamour hollywoodien à l'état pur."
     },
     {
       "id": "concert-blesses-1712",
@@ -1289,7 +1344,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Concert caritatif au profit des blessés. Les horaires diffèrent selon les sources (18 h 45 ou 19 h 30) : vérifie avant d'y aller.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Un concert solidaire à petit prix pour une belle cause."
     },
     {
       "id": "redouane-1712",
@@ -1312,7 +1368,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "L'humoriste marseillais remplit l'Arena avec son spectacle plein d'autodérision.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "L'humoriste marseillais qui remplit les salles : prépare tes abdos."
     },
     {
       "id": "coach-1712",
@@ -1333,7 +1390,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Comédie autour d'un coach de vie aux méthodes très particulières.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Un coach de vie aux méthodes très spéciales : fous rires assurés."
     },
     {
       "id": "kru-ukulele-1712",
@@ -1356,7 +1414,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "La troupe de ukulélés aixoise en concert au café culturel.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Des ukulélés et de la bonne humeur : impossible de ne pas sourire."
     },
     {
       "id": "trio-nota-1712",
@@ -1378,7 +1437,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Concert de musique de chambre dans la petite salle intimiste du Petit Duc.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "De la musique de chambre au plus près des musiciens, dans une salle intime."
     },
     {
       "id": "campus-sextius-1712",
@@ -1401,7 +1461,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "La grosse soirée étudiante du jeudi en club.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "La soirée étudiante du jeudi : viens fêter la fin du semestre !"
     },
     {
       "id": "christmas-show-granet-1812",
@@ -1424,7 +1485,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Concert pop de Noël à l'heure du déjeuner, au musée.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Un concert pop de Noël à la pause déj', gratuit, au cœur du musée."
     },
     {
       "id": "joyfully-gospel-1812",
@@ -1449,7 +1511,8 @@ window.ONFQ_DONNEES = {
       "description": "Chorale gospel sur la scène du Cours Mirabeau : trois passages de 30 minutes.",
       "lien": "https://www.aixenprovencetourism.com/aix-en-provence-fete-noel/spectacles-concerts-animations-noel/",
       "source": "Office de Tourisme d'Aix-en-Provence",
-      "horaires": "17 h, 18 h et 19 h (30 min)"
+      "horaires": "17 h, 18 h et 19 h (30 min)",
+      "accroche": "Des voix gospel en plein air sur le Cours : de la joie pure, gratuite."
     },
     {
       "id": "etudiante-henri-1812",
@@ -1471,7 +1534,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Une étudiante et un vieux monsieur bougon forcés de cohabiter : une comédie tendre.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Une cohabitation improbable qui fait rire et émeut à la fois."
     },
     {
       "id": "ciné-shanghai-1812",
@@ -1493,7 +1557,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Le grand classique de 1932 projeté dans le cycle cinéma de l'école d'art.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Un chef-d'œuvre de 1932 à (re)découvrir sur grand écran."
     },
     {
       "id": "candlelight-noel-1812",
@@ -1516,7 +1581,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Les airs de Noël joués par un ensemble à cordes, à la lueur de centaines de bougies.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Des centaines de bougies et les plus beaux airs de Noël : magique."
     },
     {
       "id": "candlelight-cabrel-1812",
@@ -1538,7 +1604,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Les chansons de Cabrel réarrangées pour quatuor, à la bougie.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Les chansons de Cabrel à la lueur des bougies : frissons garantis."
     },
     {
       "id": "fair-enough-1812",
@@ -1561,7 +1628,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Deux groupes en concert pour le vendredi soir du bar afterwork des Milles (ouverture à 17 h).",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/fair-enough-pop-acoustik.html",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Deux groupes, un verre à la main : le parfait vendredi soir."
     },
     {
       "id": "let-it-back-1812",
@@ -1585,7 +1653,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Les tubes des Beatles en live au bar.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Les Beatles en live au bar, et c'est gratuit !"
     },
     {
       "id": "show-marrons-1812",
@@ -1607,7 +1676,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Soirée karaoké chanson française pour chanter à pleins poumons avant les fêtes.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Lâche-toi au micro sur tes chansons françaises préférées !"
     },
     {
       "id": "aix-comedy-club-1812",
@@ -1630,7 +1700,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Plateau de jeunes humoristes à tout petit prix.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Des humoristes qui montent, à moins de 6 € : le bon plan rire."
     },
     {
       "id": "salsa-europia-1812",
@@ -1653,7 +1724,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Grande soirée latino avec piste ouverte à tous.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Une grande piste, de la musique latino : viens danser jusqu'au bout de la nuit."
     },
     {
       "id": "noel-bonnard-1812",
@@ -1676,7 +1748,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "DJ set spécial Noël jusque tard dans la nuit.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Un DJ set de Noël pour faire la fête avant les fêtes."
     },
     {
       "id": "candlelight-celine-1912",
@@ -1698,7 +1771,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Les grands succès de Céline Dion joués à la bougie.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Les plus grands tubes de Céline Dion à la bougie : émotion assurée."
     },
     {
       "id": "candlelight-mj-1912",
@@ -1720,7 +1794,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Les hits du roi de la pop revisités par un quatuor, dans une salle illuminée de bougies.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/candlelight-hommage-a-michael-jackson.html",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Les hits de Michael Jackson revisités à la bougie : un moment unique."
     },
     {
       "id": "jazz-room-marvin-1912",
@@ -1743,7 +1818,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Hommage jazz et soul à Marvin Gaye.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Une soirée soul et jazz qui sent bon les années Motown."
     },
     {
       "id": "boghossian-1912",
@@ -1765,7 +1841,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Un seul-en-scène qui dynamite le quotidien.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Un seul-en-scène sans filtre qui dynamite le quotidien."
     },
     {
       "id": "mon-vier-noel-1912",
@@ -1788,7 +1865,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Soirée punk-rock pour fêter Noël autrement.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Pour ceux qui préfèrent les guitares saturées aux chants de Noël."
     },
     {
       "id": "annees-80-1912",
@@ -1811,7 +1889,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Tubes disco et années 80 pour danser toute la soirée.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Ressors tes pas de danse rétro : tubes disco et 80's, gratuit !"
     },
     {
       "id": "ritual-ipn-1912",
@@ -1833,7 +1912,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Nuit électro en club.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "La nuit électro du samedi pour danser jusqu'au matin."
     },
     {
       "id": "ciné-ange-bleu-1912",
@@ -1856,7 +1936,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Le film culte de 1930 qui a révélé Marlene Dietrich.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Le film culte qui a fait de Marlene Dietrich une star mondiale."
     },
     {
       "id": "gerold-2012",
@@ -1879,7 +1960,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Spectacle musical de Noël sur la scène du Cours Mirabeau et en déambulation.",
       "lien": "https://www.aixenprovencetourism.com/aix-en-provence-fete-noel/spectacles-concerts-animations-noel/",
-      "source": "Office de Tourisme d'Aix-en-Provence"
+      "source": "Office de Tourisme d'Aix-en-Provence",
+      "accroche": "Un spectacle de Noël en plein air, gratuit, pour toute la famille."
     },
     {
       "id": "lulu-circus-2012",
@@ -1901,7 +1983,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Spectacle de marionnettes dans l'univers du cirque, pour les tout-petits.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Des marionnettes au pays du cirque : les petits vont adorer."
     },
     {
       "id": "volley-auc-martigues-2012",
@@ -1923,7 +2006,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Match de volley à domicile pour l'AUC 13.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Viens supporter les Aixois et vibrer au bord du terrain !"
     },
     {
       "id": "volley-auc-vedene-2012",
@@ -1945,7 +2029,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Deuxième match de volley de l'après-midi au gymnase.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Deuxième match de l'après-midi : enchaîne et encourage l'AUC !"
     },
     {
       "id": "jury-experience-2012",
@@ -1967,7 +2052,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Théâtre interactif : le public devient jury et décide du verdict. Aussi à 18 h.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "C'est toi qui rends le verdict : un théâtre-enquête interactif et prenant."
     },
     {
       "id": "gospel-family-2012",
@@ -1992,7 +2078,8 @@ window.ONFQ_DONNEES = {
       "description": "Gospel en famille sur la scène du Cours Mirabeau, trois passages de 30 minutes.",
       "lien": "https://www.aixenprovencetourism.com/aix-en-provence-fete-noel/spectacles-concerts-animations-noel/",
       "source": "Office de Tourisme d'Aix-en-Provence",
-      "horaires": "17 h, 18 h et 19 h (30 min)"
+      "horaires": "17 h, 18 h et 19 h (30 min)",
+      "accroche": "Du gospel en plein air pour finir le week-end en beauté, gratuit."
     },
     {
       "id": "interferences-6mic-2012",
@@ -2015,7 +2102,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Spectacle hybride entre musique live, cirque et danse. Annoncé complet, hors places spéciales.",
       "lien": "https://6mic-aix.fr/",
-      "source": "6MIC"
+      "source": "6MIC",
+      "accroche": "Musique, cirque et danse mélangés : un spectacle qui ne ressemble à aucun autre."
     },
     {
       "id": "a-cinq-sous-2112",
@@ -2037,7 +2125,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Concert de Noël dans la bastide de l'Oustau de Prouvènço.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Un concert de Noël au calme, dans une jolie bastide provençale."
     },
     {
       "id": "echecs-2112",
@@ -2060,7 +2149,8 @@ window.ONFQ_DONNEES = {
       "gratuit": true,
       "description": "Rencontres d'échecs ouvertes à tous dans un bar.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Défie des inconnus aux échecs autour d'un verre, gratuitement."
     },
     {
       "id": "christmas-rock-2212",
@@ -2083,7 +2173,8 @@ window.ONFQ_DONNEES = {
       "gratuit": null,
       "description": "Soirée rock de Noël avec deux groupes tribute.",
       "lien": "https://13.agendaculturel.fr/concert/aix-en-provence/",
-      "source": "agendaculturel.fr"
+      "source": "agendaculturel.fr",
+      "accroche": "Deux groupes tribute pour un Noël qui envoie du rock."
     },
     {
       "id": "mardi-salsa-z5-2212",
@@ -2106,7 +2197,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Soirée salsa avec le collectif Rock'Caliente.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Ton mardi soir version latino, pour seulement 8 €."
     },
     {
       "id": "ciné-gruffalo-2312",
@@ -2129,7 +2221,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Le film d'animation adapté de l'album jeunesse culte, pour les petits.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Le héros préféré des enfants sur grand écran, pour seulement 4 €."
     },
     {
       "id": "patapon-2412",
@@ -2152,7 +2245,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Comédie musicale de Noël pour les enfants.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Une comédie musicale pour faire patienter les enfants avant le grand soir."
     },
     {
       "id": "elfi-teddy-2412",
@@ -2174,7 +2268,8 @@ window.ONFQ_DONNEES = {
       "gratuit": false,
       "description": "Un conte de Noël en chansons pour les petits, l'après-midi du réveillon.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
-      "source": "oazis.app (agenda des sorties d'Aix)"
+      "source": "oazis.app (agenda des sorties d'Aix)",
+      "accroche": "Un conte de Noël en chansons pour rendre l'attente plus douce."
     },
     {
       "id": "expo-mccartney",
@@ -2198,7 +2293,8 @@ window.ONFQ_DONNEES = {
       "description": "Plus de 250 photos prises par Paul McCartney pendant l'explosion des Beatles. Derniers jours : jusqu'au 3 janvier.",
       "lien": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/exposition-paul-mccartney-photographe-1963-1964-eyes-of-the-storm-aix-en-provence-fr-6267832/",
       "source": "Provence-Alpes-Côte d'Azur Tourisme",
-      "horaires": "Mardi au dimanche, 10 h – 18 h (fermé le 25/12)"
+      "horaires": "Mardi au dimanche, 10 h – 18 h (fermé le 25/12)",
+      "accroche": "Les Beatles vus de l'intérieur, par Paul lui-même : un must pour les fans."
     },
     {
       "id": "expo-cartier-bresson",
@@ -2222,7 +2318,8 @@ window.ONFQ_DONNEES = {
       "description": "Plus de 200 photos de « l'œil du siècle », dans un hôtel particulier du quartier Mazarin.",
       "lien": "https://www.caumont-centredart.com/en/henri-cartier-bresson",
       "source": "Caumont – Centre d'art",
-      "horaires": "Tous les jours, 10 h – 18 h"
+      "horaires": "Tous les jours, 10 h – 18 h",
+      "accroche": "Plus de 200 photos de légende : l'expo photo de l'hiver."
     },
     {
       "id": "maneges-noel",
@@ -2246,7 +2343,8 @@ window.ONFQ_DONNEES = {
       "description": "Manèges pour les enfants dans le centre-ville pendant toutes les fêtes.",
       "lien": "https://www.myprovence.fr/agenda/fete-de-rue/aix-en-provence/les-maneges-de-noel",
       "source": "myprovence.fr",
-      "horaires": "Tous les jours, 10 h – 20 h"
+      "horaires": "Tous les jours, 10 h – 20 h",
+      "accroche": "Des tours de manège en plein centre pour faire briller les yeux des petits."
     },
     {
       "id": "plume-mansard",
@@ -2269,7 +2367,8 @@ window.ONFQ_DONNEES = {
       "description": "Une exposition immersive où l'on se promène dans des projections géantes.",
       "lien": "https://oazis.app/sorties/aix-en-provence/noel",
       "source": "oazis.app (agenda des sorties d'Aix)",
-      "horaires": "À partir de 10 h"
+      "horaires": "À partir de 10 h",
+      "accroche": "Plonge dans des projections géantes : une expo où l'on se promène dans l'image."
     }
   ]
 };

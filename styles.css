@@ -301,3 +301,8 @@ main { flex: 1; min-height: 0; position: relative; }
 .pw-note { font-size: .75rem; margin-top: 12px; }
 .fin-deck.verrou { border-style: solid; border-color: color-mix(in srgb, #ffb020 50%, transparent); box-shadow: inset 0 0 40px rgba(255, 176, 32, .12); }
 .form .toggle { flex-direction: row; text-align: left; }
+
+.carte-accroche { margin: -2px 0 4px; font-size: .92rem; line-height: 1.35; color: var(--texte); opacity: .92; font-style: italic; }
+.carte-accroche::before { content: "“"; color: var(--rose); font-weight: 800; margin-right: 2px; }
+.fiche-accroche { margin: -6px 0 14px; font-size: 1rem; font-style: italic; color: var(--rose); }
+@media (max-height: 700px) { .carte-accroche { font-size: .85rem; } .carte-visuel { min-height: 90px; } }

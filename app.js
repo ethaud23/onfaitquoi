@@ -358,7 +358,7 @@
     var sh = $("#sheet");
     sh.innerHTML =
       '<div class="sheet-visuel" style="background:' + degrade(e) + '"><span class="sheet-poignee"></span><button class="sheet-fermer" aria-label="Fermer">✕</button><span aria-hidden="true">' + c.emoji + '</span></div>' +
-      '<div class="sheet-contenu"><h2 id="sheet-titre">' + esc(e.titre) + '</h2>' +
+      '<div class="sheet-contenu"><h2 id="sheet-titre">' + esc(e.titre) + '</h2><p class="fiche-accroche">' + esc(accroche(e)) + '</p>' +
       '<div class="infos">' +
       '<div class="info"><span>📅</span><span><strong>' + esc(libDate(e)) + '</strong></span></div>' +
       '<div class="info"><span>📍</span><span><strong>' + esc(e.lieu.nom) + '</strong><br>' + esc(e.lieu.adresse) + ' · à ' + fmtDist(distanceDe(e)) + '</span></div>' +
@@ -479,19 +479,28 @@
     var el = document.createElement("article");
     el.className = "carte-evt" + (pos === 1 ? " derriere" : pos === 2 ? " derriere2" : "");
     el.dataset.id = e.id; el.tabIndex = pos === 0 ? 0 : -1;
-    el.setAttribute("aria-label", e.titre + ", " + libDate(e) + ", " + e.lieu.nom + ", " + (p.gratuit ? "gratuit" : p.txt) + ". Appuie pour les détails.");
+    el.setAttribute("aria-label", e.titre + ". " + accroche(e) + " " + libDate(e) + ", " + e.lieu.nom + ", " + (p.gratuit ? "gratuit" : p.txt) + ". Appuie pour les détails.");
     el.innerHTML =
       '<div class="tampon oui">J\'Y VAIS</div><div class="tampon non">BOF</div>' +
       '<div class="carte-visuel" style="background:' + degrade(e) + '"><span class="carte-cat">' + c.emoji + " " + esc(c.nom) + '</span>' +
       '<span class="prix-badge' + (p.gratuit ? " gratuit" : "") + '">' + esc(p.txt) + '</span><span class="carte-emoji" aria-hidden="true">' + c.emoji + '</span>' +
       '<span class="carte-raison">' + esc(x.raison) + '</span></div>' +
       '<div class="carte-corps"><h2 class="carte-titre">' + esc(e.titre) + '</h2>' +
+      '<p class="carte-accroche">' + esc(accroche(e)) + '</p>' +
       '<div class="carte-ligne">📅 <strong>' + esc(libDate(e)) + '</strong></div>' +
       '<div class="carte-ligne">📍 <span>' + esc(e.lieu.nom) + '</span> · ' + fmtDist(distanceDe(e)) + '</div>' +
       (lieuPrecis(e) ? '<a class="avis-google" data-avis href="' + urlAvis(e) + '" target="_blank" rel="noopener" aria-label="Voir les avis Google de ' + esc(e.lieu.nom) + '">⭐ Voir les avis Google du lieu ›</a>' : "") +
       '<div class="carte-tap">Touche la carte pour la description</div></div>';
     return el;
   }
+  var ACCROCHES = {
+    concert: "Un live à vivre en vrai, pas sur ton téléphone !", soiree: "La soirée parfaite pour décompresser entre potes.",
+    theatre: "Installe-toi confortablement et laisse-toi embarquer.", sport: "Viens vibrer et encourager au bord du terrain !",
+    expo: "Une parenthèse culturelle pour en prendre plein les yeux.", marche: "Flâne, goûte et repars avec de bonnes trouvailles.",
+    festival: "L'ambiance festive à ne pas rater cette semaine.", cinema: "Un grand écran, une salle noire : la magie du cinéma.",
+    famille: "Un vrai bon moment à partager avec les enfants.", decouverte: "Découvre Aix sous un nouveau jour."
+  };
+  function accroche(e) { return e.accroche || ACCROCHES[e.categorie] || ACCROCHES.decouverte; }
   function lieuPrecis(e) { return !/Plusieurs lieux|Centre-ville/i.test(e.lieu.nom); }
   function urlAvis(e) { var ville = /\d{5}\s+([^,]+)$/.exec(e.lieu.adresse); return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.lieu.nom.replace(/\s*\(.*\)$/, "") + ", " + (ville ? ville[1] : "Aix-en-Provence")); }
   function activerDrag(el, id) {
