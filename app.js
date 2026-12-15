@@ -134,6 +134,33 @@
     });
     return w;
   }
+  /* Ciblage intelligent (OnFaitQuoi+) : apprend les habitudes à partir des swipes */
+  function profilAppris() {
+    var p = { heures: { jour: 0, aprem: 0, soir: 0 }, weekend: 0, semaine: 0, prixOui: [], n: 0 };
+    Object.keys(S.swipes).forEach(function (id) {
+      var e = parId(id); if (!e || S.swipes[id].choix !== "oui") return;
+      var d = new Date(e.debut), h = d.getHours(), v = 1; p.n++;
+      p.heures[h < 12 ? "jour" : h < 18 ? "aprem" : "soir"] += v;
+      if (d.getDay() === 0 || d.getDay() === 6) p.weekend += v; else p.semaine += v;
+      var px = prixMin(e); if (px !== null) p.prixOui.push(px);
+    });
+    p.prixMoyen = p.prixOui.length ? p.prixOui.reduce(function (a, b) { return a + b; }, 0) / p.prixOui.length : null;
+    return p;
+  }
+  function bonusCiblage(e, w, pa) {
+    var b = 0, raison = null; if (pa.n < 2) return { b: 0, raison: null };
+    var d = new Date(e.debut), h = d.getHours(), creneau = h < 12 ? "jour" : h < 18 ? "aprem" : "soir";
+    var partCreneau = pa.heures[creneau] / pa.n; b += (partCreneau - .33) * 2;
+    if (partCreneau > .6) raison = "🎯 Ciblé pour toi : tu sors plutôt " + ({ jour: "le matin", aprem: "l'après-midi", soir: "le soir" })[creneau];
+    var we = d.getDay() === 0 || d.getDay() === 6, partWe = pa.weekend / pa.n;
+    b += (we ? partWe - .5 : .5 - partWe) * 1.2;
+    var px = prixMin(e);
+    if (pa.prixMoyen !== null && px !== null) { var ecart = Math.abs(px - pa.prixMoyen); b += Math.max(-1, 1 - ecart / 15); if (ecart < 5 && !raison) raison = "🎯 Ciblé pour toi : pile dans tes prix habituels"; }
+    var best = null; (e.tags || []).forEach(function (t) { var tw = w.tag[t] || 0; b += tw * .7; if (tw > .9 && (!best || tw > best[1])) best = [t, tw]; });
+    if (best) raison = "🎯 Ciblé pour toi : tu kiffes « " + best[0] + " »";
+    b -= popularite(e) * .9; // moins de sorties « génériques »
+    return { b: b, raison: raison };
+  }
   function popularite(e) { // simulée pour la démo (pas encore d'autres utilisateurs)
     return hash(e.id + "pop");
   }
@@ -159,9 +186,12 @@
       if (db === null) s -= .8; // prix inconnu : proposé, mais après
     }
     s += hash(e.id + (S.user ? S.user.cree : "")) * .4; // un peu de hasard
+    if (estPlus()) { var cb = bonusCiblage(e, w, PA || profilAppris()); s += cb.b; if (cb.raison) raison = cb.raison; }
     return { e: e, score: s, raison: raison || "À découvrir" };
   }
+  var PA = null;
   function pile() {
+    PA = estPlus() ? profilAppris() : null;
     var w = poids(), u = S.user || {}, rayon = u.rayon || 15, fen = fenetre(S.semaine || 0);
     var dispo = tousEvenements().filter(function (e) { return visible(e) && !S.swipes[e.id] && dansFenetre(e, fen) && distanceDe(e) <= rayon && dansBudget(e) !== false; })
       .map(function (e) { return scorer(e, w); })
@@ -536,11 +566,11 @@
     var c = config(); $("#toast").hidden = true;
     modal('<div class="paywall"><div class="paywall-logo">OnFaitQuoi<span>+</span></div>' +
       '<h2>Swipe sans limite ✨</h2><p>Tu as utilisé tes <strong>' + c.limiteSwipes + ' swipes gratuits</strong> de la semaine.</p>' +
-      '<ul class="avantages"><li>♾️ Swipes illimités, toute la semaine</li><li>🔭 Toutes les sorties, même la semaine prochaine</li><li>💜 Tu soutiens un projet local et indépendant</li></ul>' +
+      '<ul class="avantages"><li>♾️ <strong>Swipes illimités</strong>, toute la semaine</li><li>🎯 <strong>Ciblage intelligent</strong> : un algorithme apprend tes goûts, tes horaires et ton budget pour te proposer des sorties moins génériques</li><li>💜 Tu soutiens un projet local et indépendant</li></ul>' +
       '<p class="prix-plus">' + esc(c.prixPlus) + '<small>Sans engagement</small></p>' +
       '<div class="boutons"><button class="btn-primary btn-plus" id="pw-ok">Passer à OnFaitQuoi+</button><button class="btn-ghost" data-fermer>Plus tard (retour lundi)</button></div>' +
       '<p class="pw-note">Version de démonstration : aucun paiement n\'est demandé ni enregistré.</p></div>');
-    $("#pw-ok").onclick = function () { S.plus = { depuis: Date.now() }; sauver(); fermerModal(); rendreDeck(); toast("✨ Bienvenue dans OnFaitQuoi+ ! Swipes illimités."); };
+    $("#pw-ok").onclick = function () { S.plus = { depuis: Date.now() }; sauver(); fermerModal(); rendreDeck(); toast("✨ Bienvenue dans OnFaitQuoi+ ! Swipes illimités et ciblage intelligent activés."); };
   }
   function annuler() {
     var id = historique.pop(); if (!id) return; delete S.swipes[id]; sauver(); majBadge(); rendreDeck();
@@ -629,7 +659,7 @@
       '<label class="toggle"><span>Mode lecteur d\'écran (moins d\'animations, annonces vocales)</span><input type="checkbox" id="p-lecteur"' + (S.prefs.lecteur ? " checked" : "") + '></label></div>' +
 
       '<div class="bloc"><h2>Abonnement</h2>' + (estPlus()
-        ? '<p>✨ Tu es membre <strong>OnFaitQuoi+</strong> depuis le ' + fCourt.format(new Date(S.plus.depuis)) + ' : swipes illimités.</p><button class="btn-ghost btn-petit" id="p-plus-stop">Résilier (démo)</button>'
+        ? '<p>✨ Tu es membre <strong>OnFaitQuoi+</strong> depuis le ' + fCourt.format(new Date(S.plus.depuis)) + '  : swipes illimités et ciblage intelligent' + (profilAppris().n < 2 ? " (il s\'affine après 2 likes)" : " actif") + '.</p><button class="btn-ghost btn-petit" id="p-plus-stop">Résilier (démo)</button>'
         : '<p>Formule gratuite : <strong>' + restants() + ' swipe' + (restants() > 1 ? "s" : "") + ' restant' + (restants() > 1 ? "s" : "") + '</strong> sur ' + config().limiteSwipes + ' cette semaine.</p><button class="btn-primary btn-plus btn-petit" id="p-plus">✨ Découvrir OnFaitQuoi+</button>') + '</div>' +
 
       '<div class="bloc"><h2>Participer</h2><button class="btn-secondary" id="p-proposer">➕ Proposer un événement</button></div>' +
