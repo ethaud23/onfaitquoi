@@ -1,6 +1,6 @@
 /* OnFaitQuoi? — service worker : fonctionnement hors ligne + notifications. */
-var CACHE = "onfaitquoi-v2";
-var FICHIERS = ["./", "./index.html", "./styles.css", "./app.js", "./donnees.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
+var CACHE = "onfaitquoi-v3";
+var FICHIERS = ["./", "./index.html", "./styles.css", "./app.js", "./donnees.js", "./config.js", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FICHIERS); }));

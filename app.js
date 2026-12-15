@@ -62,6 +62,14 @@
   S.prefs = Object.assign({}, etatDefaut.prefs, S.prefs || {});
   function sauver() { try { localStorage.setItem(CLE, JSON.stringify(S)); } catch (e) { /* stockage indisponible : la démo continue en mémoire */ } }
 
+  /* ================= OnFaitQuoi+ (paywall de démo) ================= */
+  function config() { return Object.assign({ paywallActif: true, limiteSwipes: 10, prixPlus: "2,99 € / mois" }, window.ONFQ_CONFIG || {}, S.adminConfig || {}); }
+  function debutSemaine() { var d = new Date(); d.setHours(0, 0, 0, 0); var j = (d.getDay() + 6) % 7; d.setDate(d.getDate() - j); return +d; } // lundi 0 h
+  function swipesSemaine() { var lundi = debutSemaine(); return Object.keys(S.swipes).filter(function (k) { return (S.swipes[k].date || 0) >= lundi; }).length; }
+  function estPlus() { return !!S.plus; }
+  function bloque() { var c = config(); return c.paywallActif && !estPlus() && swipesSemaine() >= c.limiteSwipes; }
+  function restants() { return Math.max(0, config().limiteSwipes - swipesSemaine()); }
+
   /* ================= Utilitaires ================= */
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -333,6 +341,7 @@
       '<a class="action" href="' + lienItineraire(e) + '" target="_blank" rel="noopener">🧭 Itinéraire</a>' +
       (e.lien ? '<a class="action" href="' + esc(e.lien) + '" target="_blank" rel="noopener">🎟️ Billetterie / site</a>' : '<span class="action" aria-disabled="true">🎟️ Pas de lien</span>') +
       '<button class="action" data-act="partager">📤 Partager</button>' +
+      (lieuPrecis(e) ? '<a class="action" href="' + urlAvis(e) + '" target="_blank" rel="noopener">⭐ Avis Google</a>' : "") +
       '<button class="action" data-act="sms" style="grid-column:1/-1">💬 ' + (estIOS || estMac || estAndroid ? "Prévenir mes potes par SMS" : "Inviter mes potes") + '</button>' +
       '</div>' +
       '<button class="btn-ghost btn-petit" data-act="signaler">⚠️ Signaler une erreur' + (nbSig ? " (" + nbSig + "/3)" : "") + '</button>' +
@@ -403,6 +412,13 @@
     var fen = fenetre(S.semaine || 0);
     $("#semaine-chip").innerHTML = (S.semaine ? "Semaine prochaine" : "Cette semaine") + '<span class="dates"> · ' + fCourt.format(new Date(fen.de)) + " → " + fCourt.format(new Date(fen.a - 1)) + "</span>";
     $("#deck-actions").hidden = cartes.length === 0;
+    if (cartes.length && bloque()) {
+      $("#deck-actions").hidden = true;
+      deck.innerHTML = '<div class="fin-deck verrou"><div style="font-size:3rem">🔒</div><h2>T\'as utilisé tes ' + config().limiteSwipes + ' swipes gratuits</h2><p>Encore ' + cartes.length + ' sorties t\'attendent cette semaine. Tes swipes gratuits reviennent lundi.</p>' +
+        '<button class="btn-primary btn-plus" data-fin="plus">✨ Passer à OnFaitQuoi+</button><button class="btn-secondary" data-fin="sorties">Voir mes sorties</button></div>';
+      $$("[data-fin]", deck).forEach(function (b) { b.onclick = function () { if (b.dataset.fin === "plus") afficherPaywall(); else afficher("sorties"); }; });
+      return;
+    }
     if (!cartes.length) {
       var rayon = (S.user && S.user.rayon) || 15;
       deck.innerHTML = '<div class="fin-deck"><div style="font-size:3rem">🌙</div><h2>T\'as tout vu&nbsp;!</h2><p>' + (S.semaine ? "Plus rien à swiper pour la semaine prochaine dans ton rayon de " + rayon + " km." : "Plus aucune sortie cette semaine dans ton rayon de " + rayon + " km.") + '</p>' +
@@ -442,13 +458,16 @@
       '<div class="carte-corps"><h2 class="carte-titre">' + esc(e.titre) + '</h2>' +
       '<div class="carte-ligne">📅 <strong>' + esc(libDate(e)) + '</strong></div>' +
       '<div class="carte-ligne">📍 <span>' + esc(e.lieu.nom) + '</span> · ' + fmtDist(distanceDe(e)) + '</div>' +
+      (lieuPrecis(e) ? '<a class="avis-google" data-avis href="' + urlAvis(e) + '" target="_blank" rel="noopener" aria-label="Voir les avis Google de ' + esc(e.lieu.nom) + '">⭐ Voir les avis Google du lieu ›</a>' : "") +
       '<div class="carte-tap">Touche la carte pour la description</div></div>';
     return el;
   }
+  function lieuPrecis(e) { return !/Plusieurs lieux|Centre-ville/i.test(e.lieu.nom); }
+  function urlAvis(e) { var ville = /\d{5}\s+([^,]+)$/.exec(e.lieu.adresse); return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.lieu.nom.replace(/\s*\(.*\)$/, "") + ", " + (ville ? ville[1] : "Aix-en-Provence")); }
   function activerDrag(el, id) {
     var x0 = 0, y0 = 0, dx = 0, dy = 0, actif = false, bouge = false;
     var tOui = $(".tampon.oui", el), tNon = $(".tampon.non", el);
-    el.addEventListener("pointerdown", function (ev) { actif = true; bouge = false; x0 = ev.clientX; y0 = ev.clientY; dx = dy = 0; el.style.transition = "none"; try { el.setPointerCapture(ev.pointerId); } catch (e) {} });
+    el.addEventListener("pointerdown", function (ev) { if (ev.target.closest("[data-avis]")) return; actif = true; bouge = false; x0 = ev.clientX; y0 = ev.clientY; dx = dy = 0; el.style.transition = "none"; try { el.setPointerCapture(ev.pointerId); } catch (e) {} });
     el.addEventListener("pointermove", function (ev) {
       if (!actif) return; dx = ev.clientX - x0; dy = ev.clientY - y0;
       if (Math.abs(dx) > 6 || Math.abs(dy) > 6) bouge = true;
@@ -467,11 +486,17 @@
     var top = $("#deck .carte-evt:last-child");
     if (!id && top) id = top.dataset.id;
     if (!id) return;
+    if (bloque()) { var t = $('#deck .carte-evt[data-id="' + id + '"]'); if (t) t.style.transform = ""; afficherPaywall(); return; }
     var el = $('#deck .carte-evt[data-id="' + id + '"]');
     if (el) { el.style.transition = "transform .32s ease, opacity .32s ease"; el.style.transform = "translate(" + (choix === "oui" ? 140 : -140) + "vw, -30px) rotate(" + (choix === "oui" ? 30 : -30) + "deg)"; el.style.opacity = "0"; }
     S.swipes[id] = { choix: choix, date: Date.now() }; historique.push(id); sauver(); majBadge();
     var e = parId(id);
     setTimeout(rendreDeck, el ? 260 : 0);
+    if (!estPlus() && config().paywallActif) {
+      var r = restants();
+      if (r === 0) { setTimeout(afficherPaywall, 450); return; }
+      if (r <= 3) toast(r + " swipe" + (r > 1 ? "s" : "") + " gratuit" + (r > 1 ? "s" : "") + " restant" + (r > 1 ? "s" : "") + " cette semaine");
+    }
     if (choix === "oui") apresLike(e);
   }
   function texteInvitation(e) {
@@ -506,6 +531,16 @@
         demanderNotifs(function (ok) { fermerModal(); toast(ok ? "🔔 Rappel programmé 48 h avant" : "Notifications refusées : tu pourras les activer dans Profil"); verifierRappels(); });
       };
     }, 380);
+  }
+  function afficherPaywall() {
+    var c = config(); $("#toast").hidden = true;
+    modal('<div class="paywall"><div class="paywall-logo">OnFaitQuoi<span>+</span></div>' +
+      '<h2>Swipe sans limite ✨</h2><p>Tu as utilisé tes <strong>' + c.limiteSwipes + ' swipes gratuits</strong> de la semaine.</p>' +
+      '<ul class="avantages"><li>♾️ Swipes illimités, toute la semaine</li><li>🔭 Toutes les sorties, même la semaine prochaine</li><li>💜 Tu soutiens un projet local et indépendant</li></ul>' +
+      '<p class="prix-plus">' + esc(c.prixPlus) + '<small>Sans engagement</small></p>' +
+      '<div class="boutons"><button class="btn-primary btn-plus" id="pw-ok">Passer à OnFaitQuoi+</button><button class="btn-ghost" data-fermer>Plus tard (retour lundi)</button></div>' +
+      '<p class="pw-note">Version de démonstration : aucun paiement n\'est demandé ni enregistré.</p></div>');
+    $("#pw-ok").onclick = function () { S.plus = { depuis: Date.now() }; sauver(); fermerModal(); rendreDeck(); toast("✨ Bienvenue dans OnFaitQuoi+ ! Swipes illimités."); };
   }
   function annuler() {
     var id = historique.pop(); if (!id) return; delete S.swipes[id]; sauver(); majBadge(); rendreDeck();
@@ -593,6 +628,10 @@
       '<div class="bloc"><h2>Accessibilité</h2><label class="toggle"><span>Gros textes</span><input type="checkbox" id="p-gros"' + (S.prefs.grosTextes ? " checked" : "") + '></label>' +
       '<label class="toggle"><span>Mode lecteur d\'écran (moins d\'animations, annonces vocales)</span><input type="checkbox" id="p-lecteur"' + (S.prefs.lecteur ? " checked" : "") + '></label></div>' +
 
+      '<div class="bloc"><h2>Abonnement</h2>' + (estPlus()
+        ? '<p>✨ Tu es membre <strong>OnFaitQuoi+</strong> depuis le ' + fCourt.format(new Date(S.plus.depuis)) + ' : swipes illimités.</p><button class="btn-ghost btn-petit" id="p-plus-stop">Résilier (démo)</button>'
+        : '<p>Formule gratuite : <strong>' + restants() + ' swipe' + (restants() > 1 ? "s" : "") + ' restant' + (restants() > 1 ? "s" : "") + '</strong> sur ' + config().limiteSwipes + ' cette semaine.</p><button class="btn-primary btn-plus btn-petit" id="p-plus">✨ Découvrir OnFaitQuoi+</button>') + '</div>' +
+
       '<div class="bloc"><h2>Participer</h2><button class="btn-secondary" id="p-proposer">➕ Proposer un événement</button></div>' +
 
       '<div class="bloc"><h2>Mes données</h2><p>Aucun traceur, aucune pub. Tes choix restent dans ce navigateur.</p>' +
@@ -631,6 +670,8 @@
     $("#p-installer").onclick = guideInstallation;
     $("#p-gros").onchange = function (ev) { S.prefs.grosTextes = ev.target.checked; sauver(); appliquerPrefs(); };
     $("#p-lecteur").onchange = function (ev) { S.prefs.lecteur = ev.target.checked; sauver(); appliquerPrefs(); toast(ev.target.checked ? "Mode lecteur d'écran activé" : "Mode lecteur d'écran désactivé"); };
+    if ($("#p-plus")) $("#p-plus").onclick = afficherPaywall;
+    if ($("#p-plus-stop")) $("#p-plus-stop").onclick = function () { S.plus = null; sauver(); rendreProfil(); toast("Abonnement résilié"); };
     $("#p-proposer").onclick = function () { afficher("proposer"); };
     $("#p-export").onclick = function () {
       var blob = new Blob([JSON.stringify({ exporte_le: new Date().toISOString(), profil: S.user, swipes: S.swipes, propositions: S.propositions, preferences: S.prefs }, null, 2)], { type: "application/json" });
@@ -716,6 +757,15 @@
 
       '<div class="bloc"><h2>🔥 Les plus likés</h2><table class="tableau"><tr><th>Événement</th><th>Likes</th></tr>' + top.map(function (x) { return '<tr><td>' + esc(x.e.titre) + '</td><td>' + x.v + '</td></tr>'; }).join("") + '</table><p>Popularité simulée pour la démo (il n\'y a pas encore d\'autres utilisateurs).</p></div>' +
 
+      '<div class="bloc"><h2>✨ OnFaitQuoi+</h2><form class="form" id="f-plus">' +
+        '<label class="toggle"><span>Activer la limite de swipes</span><input type="checkbox" name="actif"' + (config().paywallActif ? " checked" : "") + '></label>' +
+        '<label>Swipes gratuits par semaine<input type="number" name="limite" min="1" max="500" value="' + config().limiteSwipes + '"></label>' +
+        '<label>Prix affiché<input name="prix" value="' + esc(config().prixPlus) + '"></label>' +
+        '<button class="btn-primary btn-petit" type="submit">Enregistrer</button></form>' +
+        '<p>Sur cet appareil : ' + swipesSemaine() + ' swipe(s) cette semaine · ' + (estPlus() ? "abonné ✨" : "formule gratuite") + '</p>' +
+        '<button class="btn-secondary btn-petit" id="a-reset-compteur">Remettre mon compteur à zéro</button>' +
+        '<p>ℹ️ Sans base de données, ces réglages ne valent que pour cet appareil. Pour les changer pour tout le monde, demande à Claude de modifier <code>config.js</code> (actuellement : ' + ((window.ONFQ_CONFIG || {}).limiteSwipes || 10) + ' swipes).</p></div>' +
+
       '<div class="bloc"><h2>🛰️ État des sources</h2><table class="tableau"><tr><th>Source</th><th>Événements</th><th></th></tr>' + Object.keys(sources).map(function (s) { return '<tr><td>' + esc(s) + '</td><td>' + sources[s] + '</td><td class="ok">●</td></tr>'; }).join("") + '</table></div>' +
 
       '<button class="btn-ghost" id="admin-sortir">← Quitter l\'espace admin</button></div>';
@@ -729,6 +779,12 @@
     $$("[data-refuser]", A).forEach(function (b) { b.onclick = function () { S.propositions.filter(function (x) { return x.id === b.dataset.refuser; })[0].statut = "refuse"; sauver(); rendreAdmin(); toast("Proposition refusée"); }; });
     $$("[data-retablir]", A).forEach(function (b) { b.onclick = function () { delete S.masques[b.dataset.retablir]; delete S.signalements[b.dataset.retablir]; sauver(); rendreAdmin(); toast("Événement rétabli"); }; });
     $$("[data-masquer]", A).forEach(function (b) { b.onclick = function () { S.masques[b.dataset.masquer] = true; sauver(); rendreAdmin(); toast("Événement masqué"); }; });
+    $("#f-plus").onsubmit = function (ev) {
+      ev.preventDefault(); var d = new FormData(ev.target), n = parseInt(d.get("limite"), 10);
+      if (!(n >= 1)) { toast("Entre un nombre de swipes valide"); return; }
+      S.adminConfig = { paywallActif: !!d.get("actif"), limiteSwipes: n, prixPlus: d.get("prix") || "2,99 € / mois" }; sauver(); rendreAdmin(); toast("Réglages OnFaitQuoi+ enregistrés");
+    };
+    $("#a-reset-compteur").onclick = function () { var lundi = debutSemaine(); Object.keys(S.swipes).forEach(function (k) { if (S.swipes[k].date >= lundi) S.swipes[k].date = lundi - 1; }); S.plus = null; sauver(); rendreAdmin(); toast("Compteur remis à zéro"); };
     $("#admin-sortir").onclick = function () { afficher("profil"); };
   }
 

@@ -286,3 +286,18 @@ main { flex: 1; min-height: 0; position: relative; }
 .fiche-gmap { height: 190px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); margin: 0 0 16px; background: var(--surface); }
 .fiche-gmap iframe { width: 100%; height: 100%; border: 0; display: block; }
 @media (min-width: 900px) { #vue-carte { display: grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: auto 1fr; gap: 0 12px; } .gmap-wrap { grid-row: 1 / 3; height: auto; min-height: 560px; margin: 0 0 0 4px; } .carte-liste { overflow-y: auto; } }
+
+/* ---------- Avis Google & OnFaitQuoi+ ---------- */
+.avis-google { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-top: 2px; padding: 6px 10px; border-radius: 999px; background: var(--surface2); border: 1px solid var(--line); color: var(--texte); text-decoration: none; font-size: .8rem; font-weight: 600; }
+.g-etoiles { color: #fbbc05; letter-spacing: -1px; }
+.btn-plus { background: linear-gradient(90deg, #ffb020, var(--rose), var(--violet)); box-shadow: 0 0 22px rgba(255, 176, 32, .45); }
+.paywall { text-align: center; }
+.paywall-logo { font-family: var(--font-titre); font-weight: 900; font-size: 1.6rem; margin-bottom: 6px; }
+.paywall-logo span { color: #ffb020; text-shadow: 0 0 16px rgba(255, 176, 32, .8); }
+.avantages { list-style: none; padding: 0; margin: 14px 0; display: grid; gap: 8px; text-align: left; }
+.avantages li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.prix-plus { font-family: var(--font-titre); font-size: 1.4rem; color: var(--texte) !important; margin: 6px 0; }
+.prix-plus small { display: block; font-family: var(--font); font-size: .8rem; color: var(--texte2); }
+.pw-note { font-size: .75rem; margin-top: 12px; }
+.fin-deck.verrou { border-style: solid; border-color: color-mix(in srgb, #ffb020 50%, transparent); box-shadow: inset 0 0 40px rgba(255, 176, 32, .12); }
+.form .toggle { flex-direction: row; text-align: left; }
